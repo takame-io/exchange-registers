@@ -1,4 +1,16 @@
 change_id,observed_date,effective_date,registry,jurisdiction,kind,entity_name,permalink,source_url
+cmx3lzq9v05u7l3pfao4qrned,2026-11-30,2026-11-23,CNAD_SV,SV,added,,https://takame.io/en/changes/cmx3lzq9v05u7l3pfao4qrned,https://cnad.gob.sv/en/registro-publico-psad/
+cmx3lzoqd05i0l3pfkrmzku93,2026-11-30,2026-11-18,BAFIN_DE,DE,added,,https://takame.io/en/changes/cmx3lzoqd05i0l3pfkrmzku93,https://portal.mvp.bafin.de/database/InstInfo/institutDetails.do?cmd=loadInstitutAction&institutId=102441
+cmx3lzob805e6l3pf4bggaxsv,2026-11-30,,SPK_TR,TR,status,,https://takame.io/en/changes/cmx3lzob805e6l3pf4bggaxsv,https://spk.gov.tr/kurumlar/kripto-varlik-hizmet-saglayicilar/tasfiye-surecinde-olanlar-listesi
+cmx3lzob505e5l3pfhjx0v0lw,2026-11-30,,SPK_TR,TR,status,,https://takame.io/en/changes/cmx3lzob505e5l3pfhjx0v0lw,https://spk.gov.tr/kurumlar/kripto-varlik-hizmet-saglayicilar/tasfiye-surecinde-olanlar-listesi
+cmx3lz6h301dil3pfzpvsz0t2,2026-11-30,,VARA_AE,AE,added,,https://takame.io/en/changes/cmx3lz6h301dil3pfzpvsz0t2,https://www.vara.ae/en/licenses-and-register/public-register/
+cmx3lz4nm00j5l3pfgjh6lnnt,2026-11-30,2026-11-01,FSA_JP_WARNING,JP,flagged,BeyonBank,https://takame.io/en/changes/cmx3lz4nm00j5l3pfgjh6lnnt,https://www.fsa.go.jp/policy/virtual_currency/index.html
+cmx3lz4jh00idl3pffzfzawue,2026-11-30,,FSA_JP,JP,detail,株式会社マーキュリー,https://takame.io/en/changes/cmx3lz4jh00idl3pffzfzawue,https://www.fsa.go.jp/menkyo/menkyoj/kasoutuka.xlsx
+cmx3lz4jg00icl3pfocc50up7,2026-11-30,,FSA_JP,JP,detail,オーケーコイン・ジャパン株式会社,https://takame.io/en/changes/cmx3lz4jg00icl3pfocc50up7,https://www.fsa.go.jp/menkyo/menkyoj/kasoutuka.xlsx
+cmx3lz4jf00ibl3pftiij9073,2026-11-30,,FSA_JP,JP,detail,コインチェック株式会社,https://takame.io/en/changes/cmx3lz4jf00ibl3pftiij9073,https://www.fsa.go.jp/menkyo/menkyoj/kasoutuka.xlsx
+cmx3lz4jb00ial3pf9ey98nu8,2026-11-30,,FSA_JP,JP,detail,ビットトレード株式会社,https://takame.io/en/changes/cmx3lz4jb00ial3pf9ey98nu8,https://www.fsa.go.jp/menkyo/menkyoj/kasoutuka.xlsx
+cmx3lz4ja00i9l3pfs3m5f49i,2026-11-30,,FSA_JP,JP,detail,GMOコイン株式会社,https://takame.io/en/changes/cmx3lz4ja00i9l3pfs3m5f49i,https://www.fsa.go.jp/menkyo/menkyoj/kasoutuka.xlsx
+cmx3lz4j300i8l3pf2kc2sfv7,2026-11-30,,FSA_JP,JP,detail,ビットバンク株式会社,https://takame.io/en/changes/cmx3lz4j300i8l3pf2kc2sfv7,https://www.fsa.go.jp/menkyo/menkyoj/kasoutuka.xlsx
 cmwzbgu3800hm81pf4ztss41e,2026-11-27,,ESMA_MICA_NCA,EU,flagged,Maturesorio,https://takame.io/en/changes/cmwzbgu3800hm81pf4ztss41e,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
 cmwzbgt3d00bl81pf528lih9w,2026-11-27,2026-11-23,ESMA_MICA,EU,added,Altery Connect EU B.V.,https://takame.io/en/changes/cmwzbgt3d00bl81pf528lih9w,https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv
 cmwzbgt3b00bk81pf4pkq6qy7,2026-11-27,2026-11-20,ESMA_MICA,EU,added,"VENGA EUROPE, S.L.",https://takame.io/en/changes/cmwzbgt3b00bk81pf4pkq6qy7,https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv
@@ -166,8 +178,8 @@ cmw9lqswi051xjkpf6c3i864i,2026-11-09,2026-10-28,FINTRAC_CA,CA,added,,https://tak
 cmw9lqswh051wjkpfvjn6bqj5,2026-11-09,2026-10-28,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmw9lqswh051wjkpfvjn6bqj5,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
 cmw9lqswf051vjkpfwtnm1oha,2026-11-09,2026-10-28,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmw9lqswf051vjkpfwtnm1oha,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
 cmw9lqswe051ujkpfginlvmo2,2026-11-09,2026-10-28,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmw9lqswe051ujkpfginlvmo2,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
-cmw9lqswd051tjkpfufjbo9b5,2026-11-09,2026-11-02,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmw9lqswd051tjkpfufjbo9b5,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
 cmw9lqswd051sjkpfkt65org4,2026-11-09,2026-11-02,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmw9lqswd051sjkpfkt65org4,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
+cmw9lqswd051tjkpfufjbo9b5,2026-11-09,2026-11-02,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmw9lqswd051tjkpfufjbo9b5,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
 cmw9lqswc051rjkpf947o5cdn,2026-11-09,2026-11-02,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmw9lqswc051rjkpf947o5cdn,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
 cmw9lqswb051qjkpfimx6btoh,2026-11-09,2026-11-02,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmw9lqswb051qjkpfimx6btoh,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
 cmw9lqswa051pjkpfa3za8vkn,2026-11-09,2026-10-30,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmw9lqswa051pjkpfa3za8vkn,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
