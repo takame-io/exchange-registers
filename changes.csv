@@ -1,4 +1,17 @@
 change_id,observed_date,effective_date,registry,jurisdiction,kind,entity_name,permalink,source_url
+cmxhw6v5s00i9e3pfxs7ytizj,2026-12-10,,ESMA_MICA_NCA,EU,flagged,Flex Market Option,https://takame.io/en/changes/cmxhw6v5s00i9e3pfxs7ytizj,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+cmxhw6v5r00i8e3pfyrnztu70,2026-12-10,,ESMA_MICA_NCA,EU,flagged,Xrunpelyx,https://takame.io/en/changes/cmxhw6v5r00i8e3pfyrnztu70,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+cmxhw6v5p00i7e3pfn1ex2nch,2026-12-10,,ESMA_MICA_NCA,EU,flagged,Novaris Capital,https://takame.io/en/changes/cmxhw6v5p00i7e3pfn1ex2nch,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+cmxhw6udq00c3e3pff8ys4xeu,2026-12-10,,ESMA_MICA,EU,removed,Zap (Strike) Europe Limited,https://takame.io/en/changes/cmxhw6udq00c3e3pff8ys4xeu,https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv
+cmxhw6udo00c2e3pfeszrbl6y,2026-12-10,2026-12-09,ESMA_MICA,EU,added,Hillgate Finance B.V.,https://takame.io/en/changes/cmxhw6udo00c2e3pfeszrbl6y,https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv
+cmxhw6udn00c1e3pfi4r63e4r,2026-12-10,2026-06-25,ESMA_MICA,EU,added,Zap (Strike) Europe Limited,https://takame.io/en/changes/cmxhw6udn00c1e3pfi4r63e4r,https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv
+cmxhw6udm00c0e3pft7282p2l,2026-12-10,2026-12-03,ESMA_MICA,EU,added,UAB Miqa,https://takame.io/en/changes/cmxhw6udm00c0e3pft7282p2l,https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv
+cmxhw6udl00bze3pfcg0n52kz,2026-12-10,2027-01-07,ESMA_MICA,EU,added,Volksbank Thüringen Mitte eG,https://takame.io/en/changes/cmxhw6udl00bze3pfcg0n52kz,https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv
+cmxhw6udk00bye3pfr8xvuttv,2026-12-10,2026-12-30,ESMA_MICA,EU,added,Volksbank Rhein-Lippe eG,https://takame.io/en/changes/cmxhw6udk00bye3pfr8xvuttv,https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv
+cmxhw6udi00bxe3pf0iim3p8e,2026-12-10,2026-12-15,ESMA_MICA,EU,added,Raiffeisenbank Main-Spessart eG,https://takame.io/en/changes/cmxhw6udi00bxe3pf0iim3p8e,https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv
+cmxhw6udh00bwe3pfygaqf7yw,2026-12-10,2025-04-07,ESMA_MICA,EU,detail,Commerzbank Aktiengesellschaft,https://takame.io/en/changes/cmxhw6udh00bwe3pfygaqf7yw,https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv
+cmxhw6udf00bve3pfwtnoz8t5,2026-12-10,2026-11-23,ESMA_MICA,EU,added,PEPPERSTONE EU LIMITED,https://takame.io/en/changes/cmxhw6udf00bve3pfwtnoz8t5,https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv
+cmxhw6ud900bue3pf9u0iukwp,2026-12-10,2026-06-29,ESMA_MICA,EU,detail,Unlimit Crypto Ltd,https://takame.io/en/changes/cmxhw6ud900bue3pf9u0iukwp,https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv
 cmxdm3dsj067t59pfijetrgor,2026-12-07,,SCB_BS,BS,removed,,https://takame.io/en/changes/cmxdm3dsj067t59pfijetrgor,https://scb.gov.bs/registrant-licensee-search/
 cmxdm3dsh067s59pfh366dzvv,2026-12-07,,SCB_BS,BS,removed,,https://takame.io/en/changes/cmxdm3dsh067s59pfh366dzvv,https://scb.gov.bs/registrant-licensee-search/
 cmxdm3dsg067r59pf7jo0gf9z,2026-12-07,,SCB_BS,BS,removed,,https://takame.io/en/changes/cmxdm3dsg067r59pf7jo0gf9z,https://scb.gov.bs/registrant-licensee-search/
@@ -93,8 +106,8 @@ cmxdm38sf05bp59pf2wpopfrt,2026-12-07,2026-11-18,FINTRAC_CA,CA,added,,https://tak
 cmxdm38se05bo59pflyuavpqt,2026-12-07,2026-11-18,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmxdm38se05bo59pflyuavpqt,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
 cmxdm38sd05bn59pfr4skxge9,2026-12-07,2026-11-18,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmxdm38sd05bn59pfr4skxge9,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
 cmxdm38sc05bm59pfrqkpy0kj,2026-12-07,2026-11-18,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmxdm38sc05bm59pfrqkpy0kj,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
-cmxdm38sb05bk59pfnsr5pbli,2026-12-07,2026-11-17,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmxdm38sb05bk59pfnsr5pbli,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
 cmxdm38sb05bl59pfme4pai2w,2026-12-07,2026-11-18,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmxdm38sb05bl59pfme4pai2w,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
+cmxdm38sb05bk59pfnsr5pbli,2026-12-07,2026-11-17,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmxdm38sb05bk59pfnsr5pbli,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
 cmxdm38sa05bj59pfj1y6ig5t,2026-12-07,2026-11-17,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmxdm38sa05bj59pfj1y6ig5t,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
 cmxdm38s905bi59pftnfmbr20,2026-12-07,2026-11-17,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmxdm38s905bi59pftnfmbr20,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
 cmxdm38s805bh59pfsu97v8sp,2026-12-07,2026-11-17,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmxdm38s805bh59pfsu97v8sp,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
@@ -154,8 +167,8 @@ cmxdm38qt05a059pf303cya17,2026-12-07,2026-11-10,FINTRAC_CA,CA,added,,https://tak
 cmxdm38qs059z59pfhwep31tn,2026-12-07,2026-11-10,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmxdm38qs059z59pfhwep31tn,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
 cmxdm38qr059y59pf9wrxmh1h,2026-12-07,2026-11-10,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmxdm38qr059y59pf9wrxmh1h,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
 cmxdm38qq059x59pfcqiz1yah,2026-12-07,2026-11-09,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmxdm38qq059x59pfcqiz1yah,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
-cmxdm38qp059v59pfwmtvje6a,2026-12-07,2026-11-09,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmxdm38qp059v59pfwmtvje6a,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
 cmxdm38qp059w59pfr894g1en,2026-12-07,2026-11-09,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmxdm38qp059w59pfr894g1en,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
+cmxdm38qp059v59pfwmtvje6a,2026-12-07,2026-11-09,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmxdm38qp059v59pfwmtvje6a,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
 cmxdm38qo059u59pfj5dv14nt,2026-12-07,2026-11-09,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmxdm38qo059u59pfj5dv14nt,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
 cmxdm38qn059t59pff20gdcrh,2026-12-07,2026-11-09,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmxdm38qn059t59pff20gdcrh,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
 cmxdm38qm059s59pfp637sw1b,2026-12-07,2026-11-09,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmxdm38qm059s59pfp637sw1b,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
@@ -174,8 +187,8 @@ cmxdm38q9059g59pffirbh53x,2026-12-07,2026-11-10,FINTRAC_CA,CA,added,,https://tak
 cmxdm38q8059f59pf0ky3b1nv,2026-12-07,2026-11-09,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmxdm38q8059f59pf0ky3b1nv,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
 cmxdm38q7059e59pfrmlcboff,2026-12-07,2026-11-09,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmxdm38q7059e59pfrmlcboff,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
 cmxdm38q6059d59pf09eqp1gs,2026-12-07,2026-11-09,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmxdm38q6059d59pf09eqp1gs,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
-cmxdm38q5059c59pfa7sfhzmm,2026-12-07,2026-11-09,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmxdm38q5059c59pfa7sfhzmm,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
 cmxdm38q5059b59pfhvlfen6l,2026-12-07,2026-11-09,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmxdm38q5059b59pfhvlfen6l,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
+cmxdm38q5059c59pfa7sfhzmm,2026-12-07,2026-11-09,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmxdm38q5059c59pfa7sfhzmm,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
 cmxdm38q4059a59pfeu2eakeq,2026-12-07,2026-11-09,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmxdm38q4059a59pfeu2eakeq,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
 cmxdm38q3059959pf13etpss6,2026-12-07,2026-11-09,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmxdm38q3059959pf13etpss6,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
 cmxdm38q2059859pfvte6q8jv,2026-12-07,2026-11-09,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmxdm38q2059859pfvte6q8jv,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
@@ -206,19 +219,19 @@ cmxdm38pf058l59pfnrj05rxe,2026-12-07,2026-11-04,FINTRAC_CA,CA,added,,https://tak
 cmxdm38pe058j59pfepgp0ktx,2026-12-07,2026-11-04,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmxdm38pe058j59pfepgp0ktx,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
 cmxdm38pd058i59pf135m6t1q,2026-12-07,2026-11-04,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmxdm38pd058i59pf135m6t1q,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
 cmxdm38pb058h59pfhrt08nkc,2026-12-07,2026-11-04,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmxdm38pb058h59pfhrt08nkc,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
-cmxdm38p9058f59pf7bvp3fr3,2026-12-07,2026-11-04,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmxdm38p9058f59pf7bvp3fr3,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
 cmxdm38pa058g59pf9f2sukm3,2026-12-07,2026-11-04,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmxdm38pa058g59pf9f2sukm3,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
+cmxdm38p9058f59pf7bvp3fr3,2026-12-07,2026-11-04,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmxdm38p9058f59pf7bvp3fr3,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
 cmxdm38p9058e59pf6rzerz2l,2026-12-07,2026-11-03,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmxdm38p9058e59pf6rzerz2l,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
 cmxdm38p8058d59pfgivkfefk,2026-12-07,2026-11-03,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmxdm38p8058d59pfgivkfefk,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
 cmxdm38p7058c59pf57j88pqe,2026-12-07,2026-11-03,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmxdm38p7058c59pf57j88pqe,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
-cmxdm38p5058a59pfx9s9fsum,2026-12-07,2026-10-22,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmxdm38p5058a59pfx9s9fsum,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
 cmxdm38p5058b59pfdhnmqloh,2026-12-07,2026-11-03,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmxdm38p5058b59pfdhnmqloh,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
+cmxdm38p5058a59pfx9s9fsum,2026-12-07,2026-10-22,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmxdm38p5058a59pfx9s9fsum,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
 cmxdm38p4058959pf2i1n3kx0,2026-12-07,2026-10-15,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmxdm38p4058959pf2i1n3kx0,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
 cmxdm38p3058859pfn54758jh,2026-12-07,2026-10-06,FINTRAC_CA,CA,detail,,https://takame.io/en/changes/cmxdm38p3058859pfn54758jh,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
 cmxdm38p2058759pfjrpexl10,2026-12-07,2026-10-02,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmxdm38p2058759pfjrpexl10,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
 cmxdm38p1058659pf00wt001w,2026-12-07,2026-09-24,FINTRAC_CA,CA,detail,,https://takame.io/en/changes/cmxdm38p1058659pf00wt001w,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
-cmxdm38oz058559pflqiv2moi,2026-12-07,2026-09-22,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmxdm38oz058559pflqiv2moi,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
 cmxdm38oz058459pfx2e75aui,2026-12-07,2026-09-14,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmxdm38oz058459pfx2e75aui,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
+cmxdm38oz058559pflqiv2moi,2026-12-07,2026-09-22,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmxdm38oz058559pflqiv2moi,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
 cmxdm38oy058359pft1mgjelp,2026-12-07,2026-09-10,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmxdm38oy058359pft1mgjelp,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
 cmxdm38ox058259pf6d6iwjc4,2026-12-07,2026-09-08,FINTRAC_CA,CA,detail,,https://takame.io/en/changes/cmxdm38ox058259pf6d6iwjc4,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
 cmxdm38ow058159pf3ig4t8e2,2026-12-07,2026-09-04,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmxdm38ow058159pf3ig4t8e2,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
@@ -430,8 +443,8 @@ cmw9lqsxi052vjkpfn1hv7oez,2026-11-09,,FINTRAC_CA,CA,removed,,https://takame.io/e
 cmw9lqsxh052ujkpf660lhevt,2026-11-09,,FINTRAC_CA,CA,removed,,https://takame.io/en/changes/cmw9lqsxh052ujkpf660lhevt,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
 cmw9lqsxg052tjkpf9habuq26,2026-11-09,,FINTRAC_CA,CA,removed,,https://takame.io/en/changes/cmw9lqsxg052tjkpf9habuq26,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
 cmw9lqsxf052sjkpfv3emb39e,2026-11-09,,FINTRAC_CA,CA,removed,,https://takame.io/en/changes/cmw9lqsxf052sjkpfv3emb39e,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
-cmw9lqsxe052rjkpfa2j8aumv,2026-11-09,,FINTRAC_CA,CA,removed,,https://takame.io/en/changes/cmw9lqsxe052rjkpfa2j8aumv,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
 cmw9lqsxe052qjkpfginf2ky8,2026-11-09,,FINTRAC_CA,CA,removed,,https://takame.io/en/changes/cmw9lqsxe052qjkpfginf2ky8,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
+cmw9lqsxe052rjkpfa2j8aumv,2026-11-09,,FINTRAC_CA,CA,removed,,https://takame.io/en/changes/cmw9lqsxe052rjkpfa2j8aumv,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
 cmw9lqsxd052pjkpfj8kgolmd,2026-11-09,,FINTRAC_CA,CA,removed,,https://takame.io/en/changes/cmw9lqsxd052pjkpfj8kgolmd,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
 cmw9lqsxc052ojkpfe4nq3u1q,2026-11-09,,FINTRAC_CA,CA,removed,,https://takame.io/en/changes/cmw9lqsxc052ojkpfe4nq3u1q,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
 cmw9lqsxb052njkpfsa29heo1,2026-11-09,,FINTRAC_CA,CA,removed,,https://takame.io/en/changes/cmw9lqsxb052njkpfsa29heo1,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
@@ -455,8 +468,8 @@ cmw9lqswq0526jkpfxjmrl4y1,2026-11-09,2026-11-02,FINTRAC_CA,CA,added,,https://tak
 cmw9lqswp0525jkpf74ri9j8f,2026-11-09,2026-11-02,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmw9lqswp0525jkpf74ri9j8f,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
 cmw9lqswo0524jkpfbr7f7a4v,2026-11-09,2026-11-02,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmw9lqswo0524jkpfbr7f7a4v,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
 cmw9lqswn0523jkpfv66upakc,2026-11-09,2026-11-02,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmw9lqswn0523jkpfv66upakc,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
-cmw9lqswm0522jkpfdlr1957z,2026-11-09,2026-11-02,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmw9lqswm0522jkpfdlr1957z,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
 cmw9lqswm0521jkpf073a9bur,2026-11-09,2026-10-28,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmw9lqswm0521jkpf073a9bur,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
+cmw9lqswm0522jkpfdlr1957z,2026-11-09,2026-11-02,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmw9lqswm0522jkpfdlr1957z,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
 cmw9lqswl0520jkpftuh9hukn,2026-11-09,2026-10-28,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmw9lqswl0520jkpftuh9hukn,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
 cmw9lqswk051zjkpfbn1ygkm7,2026-11-09,2026-10-28,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmw9lqswk051zjkpfbn1ygkm7,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
 cmw9lqswj051yjkpfyfls2cf7,2026-11-09,2026-10-28,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmw9lqswj051yjkpfyfls2cf7,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
@@ -464,8 +477,8 @@ cmw9lqswi051xjkpf6c3i864i,2026-11-09,2026-10-28,FINTRAC_CA,CA,added,,https://tak
 cmw9lqswh051wjkpfvjn6bqj5,2026-11-09,2026-10-28,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmw9lqswh051wjkpfvjn6bqj5,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
 cmw9lqswf051vjkpfwtnm1oha,2026-11-09,2026-10-28,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmw9lqswf051vjkpfwtnm1oha,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
 cmw9lqswe051ujkpfginlvmo2,2026-11-09,2026-10-28,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmw9lqswe051ujkpfginlvmo2,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
-cmw9lqswd051sjkpfkt65org4,2026-11-09,2026-11-02,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmw9lqswd051sjkpfkt65org4,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
 cmw9lqswd051tjkpfufjbo9b5,2026-11-09,2026-11-02,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmw9lqswd051tjkpfufjbo9b5,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
+cmw9lqswd051sjkpfkt65org4,2026-11-09,2026-11-02,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmw9lqswd051sjkpfkt65org4,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
 cmw9lqswc051rjkpf947o5cdn,2026-11-09,2026-11-02,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmw9lqswc051rjkpf947o5cdn,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
 cmw9lqswb051qjkpfimx6btoh,2026-11-09,2026-11-02,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmw9lqswb051qjkpfimx6btoh,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
 cmw9lqswa051pjkpfa3za8vkn,2026-11-09,2026-10-30,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmw9lqswa051pjkpfa3za8vkn,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
@@ -489,8 +502,8 @@ cmw9lqsvs0518jkpfn6s6mkie,2026-11-09,2026-10-27,FINTRAC_CA,CA,added,,https://tak
 cmw9lqsvr0517jkpfqa2x3iw7,2026-11-09,2026-10-14,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmw9lqsvr0517jkpfqa2x3iw7,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
 cmw9lqsvq0516jkpfqshens59,2026-11-09,2026-10-27,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmw9lqsvq0516jkpfqshens59,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
 cmw9lqsvp0515jkpf96n5a2zi,2026-11-09,2026-10-27,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmw9lqsvp0515jkpf96n5a2zi,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
-cmw9lqsvo0514jkpffuog8ene,2026-11-09,2026-10-29,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmw9lqsvo0514jkpffuog8ene,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
 cmw9lqsvn0513jkpfunpp8yz6,2026-11-09,2026-10-22,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmw9lqsvn0513jkpfunpp8yz6,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
+cmw9lqsvo0514jkpffuog8ene,2026-11-09,2026-10-29,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmw9lqsvo0514jkpffuog8ene,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
 cmw9lqsvm0512jkpfbszfevvh,2026-11-09,2026-10-29,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmw9lqsvm0512jkpfbszfevvh,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
 cmw9lqsvl0511jkpfkt08ycet,2026-11-09,2026-10-26,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmw9lqsvl0511jkpfkt08ycet,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
 cmw9lqsvk0510jkpfjd4vvts7,2026-11-09,2026-10-27,FINTRAC_CA,CA,added,,https://takame.io/en/changes/cmw9lqsvk0510jkpfjd4vvts7,https://fintrac-canafe.canada.ca/msb-esm/msb-report-eng
