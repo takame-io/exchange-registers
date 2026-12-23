@@ -1,219 +1,688 @@
 registry,jurisdiction,entity_name,reference_id,register_status,effective_date,services,website_domains,source_url
-ESMA_MICA_NCA,EU,01LUHAR,,NON_COMPLIANT,,,01luhar.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,03WAKIH,,NON_COMPLIANT,,,03wakih.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,09pqws,,NON_COMPLIANT,,,09pqws.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,12DEF,,NON_COMPLIANT,,,12def.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,3VK1O5,,NON_COMPLIANT,,,3vk1o5.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,78DEF,,NON_COMPLIANT,,,78def.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,78Yzb,,NON_COMPLIANT,,,78yzb.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,ADAN82,,NON_COMPLIANT,,,adan82.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Aes332,,NON_COMPLIANT,,,aes332.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,AKQ,,NON_COMPLIANT,,,akqa715.it | akq1181.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,AlphaCapital,,NON_COMPLIANT,,,alpha-capital.finance,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Arbismart UAB,,NON_COMPLIANT,,,arbismart.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,ArgonInternational,,NON_COMPLIANT,,,argonintgroup.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Asd967,,NON_COMPLIANT,,,asd967.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,AsdD952,,NON_COMPLIANT,,,asd952.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,ASWD78,,NON_COMPLIANT,,,aswd78.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Atomic Wallet,,NON_COMPLIANT,,,atomicwallet.io,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Aurum Foundation,,NON_COMPLIANT,,,aurum.foundation,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,AWE818,,NON_COMPLIANT,,,awe818.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Aziovale,,NON_COMPLIANT,,,fintrendtrackerq.info | zenithad.top | marketflowgridz.top,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Bank Bit,,NON_COMPLIANT,,,bank-bit.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Beaver Dealer UAB,,NON_COMPLIANT,,,beaverdealer.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,BeratCoin,,NON_COMPLIANT,,,btc6688.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,BHP536,,NON_COMPLIANT,,,bhp536.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,BitGptApp,,NON_COMPLIANT,,,lagrovine.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Bithf Pro,,NON_COMPLIANT,,,bitfpro.org,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Bitstore Europe UAB,,NON_COMPLIANT,,,bit.store,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,BlackFort Pay UAB,,NON_COMPLIANT,,,blackfortpay.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Blockbyteq,,NON_COMPLIANT,,,blockbyteq.top,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Blocknet Finance UAB,,NON_COMPLIANT,,,bnfex.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,BNG373,,NON_COMPLIANT,,,bng373.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Brelliozo IA,,NON_COMPLIANT,,,brelliozoia-it.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Bvoxed,,NON_COMPLIANT,,,bvoxed.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,C7VIZ,,NON_COMPLIANT,,,c7viz.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Caa871,,NON_COMPLIANT,,,caa871.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Cardinemodevo,,NON_COMPLIANT,,,cardinemodevo.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Cdx818,,NON_COMPLIANT,,,cdx818.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,CDZG36,,NON_COMPLIANT,,,cdzg36.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Cervo Rendisco,,NON_COMPLIANT,,,cervorendisco.com | cervo-rendisco.com | cervo-rendisco.net | cervo-rendisco.site | cervorendisco-ai.com | cervorendiscoia.com | cervo-rendiscoia.com | cervorendisco-it.click,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Cexrqw.com,,NON_COMPLIANT,,,cexrqw.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,CFSD123,,NON_COMPLIANT,,,cfsd123.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Cfw896,,NON_COMPLIANT,,,cfw896.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Chainexelonfin,,NON_COMPLIANT,,,chainexelonfin.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Coailray UAB,,NON_COMPLIANT,,,sends.plus,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,CoinBank Exchange,,NON_COMPLIANT,,,coinbankexchange.icu,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Coingridr.top,,NON_COMPLIANT,,,coingridr.top,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Corona Fondenza,,NON_COMPLIANT,,,coronafondenza.com | corona-fondenza.net,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Cryptoin24,,NON_COMPLIANT,,,cryptoin24.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Cvetpay UAB,,NON_COMPLIANT,,,cvetpay.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Dashaxid400,,NON_COMPLIANT,,,dashaxid400.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Deroka UAB,,NON_COMPLIANT,,,dtcoin.tech | dtwallet.io | forcedmarketcap.tech,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,DFG789,,NON_COMPLIANT,,,dfg789.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Dfh226,,NON_COMPLIANT,,,dfh226.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,DFH258,,NON_COMPLIANT,,,dfh258.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,DFW222,,NON_COMPLIANT,,,dfw222.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Dobibo,,NON_COMPLIANT,,,dobibo.com | dobibo1.com | dobibo2.com | dbbddrb.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,DRST78,,NON_COMPLIANT,,,drst78.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Druvaxio,,NON_COMPLIANT,,,druvaxio-invest.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,DSG158,,NON_COMPLIANT,,,dsg158.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,DSHS82,,NON_COMPLIANT,,,dshs82.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,DSS776,,NON_COMPLIANT,,,dss776.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,DTSocialize Holding PLC,,NON_COMPLIANT,,,dtsmoney.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Dxago,,NON_COMPLIANT,,,dxago.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,DXGE85,,NON_COMPLIANT,,,dxge85.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,DXZ175,,NON_COMPLIANT,,,dxz175.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Egalite.bond,,NON_COMPLIANT,,,egalite.bond,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Egplus.vip,,NON_COMPLIANT,,,egplus.vip,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Entratezza,,NON_COMPLIANT,,,entratezza.com | entratezza-ia.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Epic Maxalt Neo,,NON_COMPLIANT,,,elapidpcsf.cc,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,ERE316,,NON_COMPLIANT,,,ere316.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Erw326,,NON_COMPLIANT,,,erw326.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,ERY357,,NON_COMPLIANT,,,ery357.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Eryxavin,,NON_COMPLIANT,,,eryxavin.net | eryxavin.org | eryxavinit.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Etww78,,NON_COMPLIANT,,,etww78.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Euchanges UAB,,NON_COMPLIANT,,,orizon.finance,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Europe Exchange UAB,,NON_COMPLIANT,,,uabexchange.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,EwdS66,,NON_COMPLIANT,,,ewds66.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,EWQ778,,NON_COMPLIANT,,,ewq778.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,EWTD55,,NON_COMPLIANT,,,ewtd55.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,EZWQ66,,NON_COMPLIANT,,,ezwq66.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Fameexn,,NON_COMPLIANT,,,fameexn.top | fameexn.com | fameexe.top | fameexj.top,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Fgd326,,NON_COMPLIANT,,,fgd326.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,FGJ329,,NON_COMPLIANT,,,fgj329.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,FHD016,,NON_COMPLIANT,,,fhd016.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,FHF326,,NON_COMPLIANT,,,fhf326.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Flandenzo,,NON_COMPLIANT,,,flandenzo.com | flandenzoia.net | flandenzo-it.org | flandenzoia.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Flex Market Option,,NON_COMPLIANT,,,flexmarketoption247.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Flipchain UAB,9845009DC2IB0EV1D425,NON_COMPLIANT,,,flipchain.io,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Forte Valbit,,NON_COMPLIANT,,,fortevalbit.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Fortunezza,,NON_COMPLIANT,,,fortunezza.com | fortunezza.org,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Frame 2U Avapro,,NON_COMPLIANT,,,frame-2u-avapro.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,FundFy Investment Club UAB,8945004KA01ECR292U16,NON_COMPLIANT,,,fundfy.io,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,GDY733,,NON_COMPLIANT,,,gdy733.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,GFF612,,NON_COMPLIANT,,,gff612.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,GFJ123,,NON_COMPLIANT,,,gfj123.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Gigtaskr,,NON_COMPLIANT,,,gigtaskr.top,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,GJG258,,NON_COMPLIANT,,,gjg258.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,GKJ159,,NON_COMPLIANT,,,gkj159.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Global Dynamic Trade,,NON_COMPLIANT,,,globaldynamictrade.org,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,GoFin Technology UAB,,NON_COMPLIANT,,,gofinans.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,GRT325,,NON_COMPLIANT,,,grt325.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Hct685,,NON_COMPLIANT,,,hct685.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,HGJ258,,NON_COMPLIANT,,,hgj258.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Hjk172,,NON_COMPLIANT,,,hjk172.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,HREE25,,NON_COMPLIANT,,,hree25.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,HTXcoin-az,,NON_COMPLIANT,,,htxcoin-az.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,HUMB UAB,984500DI4B9F1D0E0446,NON_COMPLIANT,,,humb.io,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,IncomeMax,,NON_COMPLIANT,,,iincome-max.com | iincomemax.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Interersos-Interesosf,,NON_COMPLIANT,,,interersosf.org | interersos.org,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Interersos.it,,NON_COMPLIANT,,,interersos.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Jgcmgs,,NON_COMPLIANT,,,jgcmgs.co,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,JMY999,,NON_COMPLIANT,,,jmy999.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Jzmor,,NON_COMPLIANT,,,jzmor.com | jzmor-it57659.com | jzmor-it33583.com | jzmor-it99518.com | jzmor-it52337.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,K9C3Y,,NON_COMPLIANT,,,k9c3y.fr,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Kapidex Nx,,NON_COMPLIANT,,,kapidexnx.net,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Kortex,,NON_COMPLIANT,,,kortexbit.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,KSDF12,,NON_COMPLIANT,,,ksdf12.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,L88159,,NON_COMPLIANT,,,l88159.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Liq Finance UAB,,NON_COMPLIANT,,,rize.hk,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Lucrumiagroup,,NON_COMPLIANT,,,lucrumiaofficial.co | lucrumiamode.co,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Lucrumiagroup.co,,NON_COMPLIANT,,,lucrumiagroup.co,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Lumex,,NON_COMPLIANT,,,stratoslumex.com | stratoslumex.net,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,LWEX,,NON_COMPLIANT,,,lwex.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,M1gqv,,NON_COMPLIANT,,,m1gqv.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Maturesorio,,NON_COMPLIANT,,,maturesorio.com | maturesorio-ai.com | maturesorio-it.net | maturesorio.it | maturesorio-ia.com | maturesorio.org | maturesorio.net | finzy0-id97.sbs,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,MEXC Global,,NON_COMPLIANT,,,mexc.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,MJU567,,NON_COMPLIANT,,,mju567.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,MultiExchange UAB,,NON_COMPLIANT,,,multiexc.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,NETWORK CAPITAL LTD,,NON_COMPLIANT,,,network-capital-partners.com | networkcapital-partnersltd.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Nextrize Invest,,NON_COMPLIANT,,,nextrize.org | trck-oklomin.info,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Niufo,,NON_COMPLIANT,,,niufo.co,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Novaris Capital,,NON_COMPLIANT,,,novaris-capitallimited.cfd,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Ofuyc,,NON_COMPLIANT,,,ofuyc.com | ofuyc-32516it.com | ofuyc-55337it.com | ofuyc-23166it.com | ofuyc-33111it.com | ofuyc-83255it.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Orange stream UAB,,NON_COMPLIANT,,,cryptoorange.lt,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Orolonix-invest.com - Cyberirfy.icu,,NON_COMPLIANT,,,orolonix-invest.com | cyberirfy.icu,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Oxelvian,,NON_COMPLIANT,,,oxelvian.it | oxelvian.net | oxelvian.io | oxelvian.tech | oxelvian-it.net,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Patrimera,,NON_COMPLIANT,,,bircholtless.top | econmilanozone88.pro | romatrendix.xyz,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Paycraftv.top - Paycraftn.top,,NON_COMPLIANT,,,paycraftv.top | paycraftn.top,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,POD Europe UAB,,NON_COMPLIANT,,,partofdream.io,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Portafica,,NON_COMPLIANT,,,rowanbarrowty.pro | synthiumd.pro | florentiad.info | designlabyu.top | marketpulsehubx.top | italinsightpro.top | marketpulserf.info | travelnetty.pro | meridianad.info | borealhub.pro | clariseline.top | truewarmheartedpath.pro | truelightbeamd.pro | mindsparklety.info | spiritsweetbalanceup.top,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Pxm266,,NON_COMPLIANT,,,pxm266.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,R4MOX,,NON_COMPLIANT,,,r4mox.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Rango Opularis,,NON_COMPLIANT,,,rangoopularis.net | rangoopularis.com | rangoopularis-ai.com | rango-opularis.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,REG775,,NON_COMPLIANT,,,reg775.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Renditanzia,,NON_COMPLIANT,,,renditanziait.com | renditanzia-it.com | renditanziaai.com | renditanziaaibot.com | renditanziabot.com | renditanzia.xyz | renditanziaofficial.com | renditanzia.online | renditanzia.sbs | renditanzia.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Rer221,,NON_COMPLIANT,,,rer221.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,RER885,,NON_COMPLIANT,,,rer885.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Reversal Investment Group,,NON_COMPLIANT,,,reversalsimgroup.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,RSD996,,NON_COMPLIANT,,,rsd996.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Rtut62,,NON_COMPLIANT,,,rtut62.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,RYE036,,NON_COMPLIANT,,,rye026.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,RYE326,,NON_COMPLIANT,,,rye326.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,RYR888,,NON_COMPLIANT,,,ryr888.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Sdd316,,NON_COMPLIANT,,,sdd316.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Sdf837,,NON_COMPLIANT,,,sdf837.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Sdh878,,NON_COMPLIANT,,,sdh878.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,SDS031,,NON_COMPLIANT,,,sds031.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,SDS323,,NON_COMPLIANT,,,sds323.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,SDTG99,,NON_COMPLIANT,,,sdtg99.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,SFS854,,NON_COMPLIANT,,,sfs854.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,SJCJ11,,NON_COMPLIANT,,,sjcj11.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Skillnexp,,NON_COMPLIANT,,,skillnexp.top,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Smartbitboost,,NON_COMPLIANT,,,smartbitboost.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Solvexpulse53ai,,NON_COMPLIANT,,,solvexpulse53ai.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Sovriapro,,NON_COMPLIANT,,,sovriapro.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Spazio Finanziario,,NON_COMPLIANT,,,spaziofinanziario.com | spaziofinanziario.pro,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Stock Credit Wallet,,NON_COMPLIANT,,,stockcreditwallet.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Stream Herplex Nx,,NON_COMPLIANT,,,shaftdwke.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Swipelux OÜ,,NON_COMPLIANT,,,swipelux.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Sxr922,,NON_COMPLIANT,,,sxr922.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,SYBZ,,NON_COMPLIANT,,,sybzgroup.co,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Syk755,,NON_COMPLIANT,,,syk755.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Tesorvenza,,NON_COMPLIANT,,,tesorvenza.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Tmxa,,NON_COMPLIANT,,,60yg.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,TNT788,,NON_COMPLIANT,,,tnt788.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,TNT882,,NON_COMPLIANT,,,tnt882.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,TONWEX UAB,894500P8WM0P9VCBYI09,NON_COMPLIANT,,,tonwex.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,TRUT88,,NON_COMPLIANT,,,trut88.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,TUT551,,NON_COMPLIANT,,,tut551.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,TUU158,,NON_COMPLIANT,,,tuu158.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,TYT827,,NON_COMPLIANT,,,tyt827.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,TYU105,,NON_COMPLIANT,,,tyu105.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,"UAB ""Coincierge holdings""",,NON_COMPLIANT,,,coincierge.io,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,"UAB ""E-gates""",,NON_COMPLIANT,,,e-gates.io,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,UAB IO Ready,,NON_COMPLIANT,,,bitreadypay.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,UAB ROQQU TECHNOLOGIES,6488H93NCIV501IU5239,NON_COMPLIANT,,,roqqu.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,"UAB ""Sapion Solution""",,NON_COMPLIANT,,,sapion.org,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,UAB SwiftHorizon,894500NEDIAHQSAMPI59,NON_COMPLIANT,,,swifthorizon.net,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,"UAB ""Unich Global""",,NON_COMPLIANT,,,unich.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,UAB Veetrblox,,NON_COMPLIANT,,,veetrblox.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Uiu258,,NON_COMPLIANT,,,uiu258.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Uyr968|Fwq367,,NON_COMPLIANT,,,uyr968.it | fwq367.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Valoranco,,NON_COMPLIANT,,,valoranco.com | valoranco.org,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Valutixitalia,,NON_COMPLIANT,,,valutixitalia.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Veltrixmax-invest.com - Ayquozeber.com,,NON_COMPLIANT,,,veltrixmax-invest.com | ayquozeber.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Wct pay UAB,,NON_COMPLIANT,,,wctpay.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,WES218,,NON_COMPLIANT,,,wes218.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,White Mint Financial Company s.r.o.,,NON_COMPLIANT,,,algosone.ai,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Xpay Global UAB,,NON_COMPLIANT,,,xpayglobal.io,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Xrunpelyx,,NON_COMPLIANT,,,xrunpelyx.it | xrunpelyx.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,XUR652,,NON_COMPLIANT,,,xur652.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,XZD316,,NON_COMPLIANT,,,xzd316.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Ymg686,,NON_COMPLIANT,,,ymg686.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Ynln.com,,NON_COMPLIANT,,,ynln.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,YQZ585,,NON_COMPLIANT,,,yqz585.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,YTH937,,NON_COMPLIANT,,,yth937.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,YTT975,,NON_COMPLIANT,,,ytt975.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Yue157,,NON_COMPLIANT,,,yue157.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,YUI236,,NON_COMPLIANT,,,yui236.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,YUU369,,NON_COMPLIANT,,,yuu369.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Yuy257,,NON_COMPLIANT,,,yuy257.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Yyt369,,NON_COMPLIANT,,,yyt369.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,YZA335,,NON_COMPLIANT,,,yza335.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,ZeriaFunding,,NON_COMPLIANT,,,zeriafunding.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,ZeroTrillionWorld,,NON_COMPLIANT,,,zerotrillionworld.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,ZGV796,,NON_COMPLIANT,,,zgv796.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,ZZCoin,,NON_COMPLIANT,,,zzcoingy.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
-ESMA_MICA_NCA,EU,Zzx726,,NON_COMPLIANT,,,zzx726.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,01LUHAR,,NON_COMPLIANT,2025-12-03,,01luhar.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,03WAKIH,,NON_COMPLIANT,2025-12-03,,03wakih.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,09pqws,,NON_COMPLIANT,2025-07-10,,09pqws.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,12DEF,,NON_COMPLIANT,2025-09-16,,12def.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,212 EUROPE LIMITED LTD|212 EUROPE LIMITED|212 EUROPE LIMITED UK LTD,,NON_COMPLIANT,2025-10-27,,ctxeurope.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,3VK1O5,,NON_COMPLIANT,2026-06-24,,3vk1o5.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,78DEF,,NON_COMPLIANT,2025-07-10,,78def.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,78Yzb,,NON_COMPLIANT,2026-03-24,,78yzb.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,AAYOKX,,NON_COMPLIANT,2026-05-18,,aayokx.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,ACAPITAL BBAGENCIA (CLONE),,NON_COMPLIANT,2025-12-09,,acapital-bbagencia.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,ACCUINDEXEU.COM,,NON_COMPLIANT,2025-01-13,,accuindexeu.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,ADAN82,,NON_COMPLIANT,2026-01-28,,adan82.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,ADROFX,,NON_COMPLIANT,2025-02-17,,adrofx.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,ADVENZA LIMITED|MERCANTIX|MERC INVESTMENTS PTY LTD,,NON_COMPLIANT,2025-11-03,,mercantix.io,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Aes332,,NON_COMPLIANT,2026-03-24,,aes332.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,AGF ASSET MANAGEMENT,,NON_COMPLIANT,2025-06-23,,agf-am.org,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,AI CHAIN TRADER,,NON_COMPLIANT,2025-07-14,,aichaintrader.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,AI-MININGEX,,NON_COMPLIANT,2025-07-21,,aiminingex.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,AKQ,,NON_COMPLIANT,2025-03-19,,akqa715.it | akq1181.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,ALGO GUARD,,NON_COMPLIANT,2026-10-05,,algoguard.ai,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,ALGOSONE (APP)|ALGOSONE|WHITE MINT FINANCIAL COMPANY S.R.O.,,NON_COMPLIANT,2025-07-14,,algosone.ai,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,AlphaCapital,,NON_COMPLIANT,2025-11-20,,alpha-capital.finance,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,ALPHA-EARN,,NON_COMPLIANT,2025-06-09,,alpha-earn.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,ALPHAIBERIA,,NON_COMPLIANT,2026-06-22,,alphaiberia.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,ALPHATRADE PRO,,NON_COMPLIANT,2025-06-09,,alphatradeproltd.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,ALTEX MOMENTUM (CLONE),,NON_COMPLIANT,2025-12-01,,finance-discovery.com | altex-momentum.io,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,ALTURA ALGO (CLONE),,NON_COMPLIANT,2026-07-20,,alturalgo.ai,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,ALURE TRADING,,NON_COMPLIANT,2026-02-02,,aluretrading.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,AMIBIT,,NON_COMPLIANT,2025-06-09,,amibit.cfd,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,ANFI TRADE|ANAFI TRADE,,NON_COMPLIANT,2026-03-16,,anafitrade.net,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,APEX INVESTMENTIMENTOS.LTD,,NON_COMPLIANT,2026-02-23,,apexinvestimentos.ltd,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,APOLLOCSE (CLONE)|APOLLOCSE GLOBAL LTD (CLONE)|APOLLO CSE (CLONE),,NON_COMPLIANT,2026-05-04,,apollocse.ai | apollocse.com | apollocse.ac | apollocse.co,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,APP AI|MISTRAL AI|GAS FLEX AI|GAS FLEX AI 1.0,,NON_COMPLIANT,2026-06-08,,,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,APP JAMINING (JAMINING.IO)|JAMINING,,NON_COMPLIANT,2026-02-09,,jamining.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Arbismart UAB,,NON_COMPLIANT,2025-04-30,,arbismart.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,ArgonInternational,,NON_COMPLIANT,2025-03-19,,argonintgroup.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Asd967,,NON_COMPLIANT,2026-04-30,,asd967.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,AsdD952,,NON_COMPLIANT,2026-03-24,,asd952.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,ASEVIAVENTURE (CLONE),,NON_COMPLIANT,2026-08-31,,asviaventure.com | aseviia-venture.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,ASSET MANAGEMENT ONE LIMITED (CLONE),,NON_COMPLIANT,2026-02-02,,assetmoneint.finance | assetmenagement.com | asset-m-o-international.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,ASSETSGLOBAL TRADES,,NON_COMPLIANT,2025-09-01,,assetsglobetradesltd.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,ASWD78,,NON_COMPLIANT,2026-10-14,,aswd78.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,ATEX COIN LTD,,NON_COMPLIANT,2025-03-10,,atexcoin.ltd,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,ATOMIC PROTOCOL SYSTEMS OÜ|ATOMIC WALLET,,NON_COMPLIANT,2025-11-24,,atomicwallet.io,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Atomic Wallet,,NON_COMPLIANT,2025-07-16,,atomicwallet.io,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,AUREON TRADE,,NON_COMPLIANT,2026-03-30,,aureontrade.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,AURORA TRADESP,,NON_COMPLIANT,2025-09-01,,auroratradesp.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,AURUM FINANZAS,,NON_COMPLIANT,2025-07-28,,aurumfinanzas.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Aurum Foundation,,NON_COMPLIANT,2026-06-29,,aurum.foundation,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,AUTHPIPSFX,,NON_COMPLIANT,2025-03-31,,authpips-fx.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,AVATRADEX,,NON_COMPLIANT,2026-03-16,,avatraem.com | etzdumskvv.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,AVENTUS CONSULTANCY LTD,,NON_COMPLIANT,2025-07-28,,avenconsultancy.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,AWE818,,NON_COMPLIANT,2025-09-16,,awe818.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,AYDOPRO,,NON_COMPLIANT,2026-02-23,,aydopro.io,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Aziovale,,NON_COMPLIANT,2026-05-06,,fintrendtrackerq.info | zenithad.top | marketflowgridz.top,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,BALANZFX,,NON_COMPLIANT,2026-05-04,,balanzfx.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Bank Bit,,NON_COMPLIANT,2026-06-29,,bank-bit.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Beaver Dealer UAB,,NON_COMPLIANT,2026-11-03,,beaverdealer.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,BeratCoin,,NON_COMPLIANT,2025-05-21,,btc6688.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,BERYONEX APP|BERYPT,,NON_COMPLIANT,2026-03-16,,,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,BESTRADER,,NON_COMPLIANT,2025-09-29,,bestrader.io,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,BEST WALLET EOO,,NON_COMPLIANT,2025-06-09,,bestwallet.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,BEST WALLET TOKEN|APP BEST WALLET EOOD (BESTWALLET.MOBILE),,NON_COMPLIANT,2025-09-08,,bestwallettoken.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,BETTERASSET-CAPITAL,,NON_COMPLIANT,2025-07-14,,betterasset-capital.ltd,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,BGTMAX,,NON_COMPLIANT,2026-07-06,,bgtmax.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,BHP536,,NON_COMPLIANT,2025-07-30,,bhp536.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,BICONOMY FX MARKET EXCHANGE,,NON_COMPLIANT,2025-03-24,,biconomyfxmartxch.live,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,BIT AXIS,,NON_COMPLIANT,2025-03-10,,bit-axis.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,BITCOINEER,,NON_COMPLIANT,2025-04-07,,thebitcoineer.com | bitcoineerapp.com | bitcoineer.gg | bitcoineer.io,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,BITCOIN-INFORM|ESTABLE COREXIS,,NON_COMPLIANT,2026-10-05,,bitcoin-inform.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,BITCOIN TRADER,,NON_COMPLIANT,2026-07-27,,bitcoin-trader.biz,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,BITCOIN TRADER ESPAÑA,,NON_COMPLIANT,2026-07-20,,bitcointraderai.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,BITDEX 5,,NON_COMPLIANT,2026-11-16,,bitdex5.top,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,BITEXPAT,,NON_COMPLIANT,2025-06-09,,bitexpat.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,BitGptApp,,NON_COMPLIANT,2026-05-14,,lagrovine.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,BIT GPT APP,,NON_COMPLIANT,2025-09-08,,bitgptapp.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Bithf Pro,,NON_COMPLIANT,2026-06-29,,bitfpro.org,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,BITLYCO,,NON_COMPLIANT,2025-04-14,,bitlyco.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,BITNEST,,NON_COMPLIANT,2026-04-27,,bitnest.me | bitnest.ad,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,BITSA SAS|BITSA,,NON_COMPLIANT,2026-07-20,,bitsacard.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,BITSTACK VENTURES,,NON_COMPLIANT,2026-03-02,,bitstack-ventures.ltd,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Bitstore Europe UAB,,NON_COMPLIANT,2026-11-03,,bit.store,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,BlackFort Pay UAB,,NON_COMPLIANT,2026-11-03,,blackfortpay.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,BLITZ FINANCE,,NON_COMPLIANT,2026-03-09,,blitz365finance.org,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Blockbyteq,,NON_COMPLIANT,2025-04-30,,blockbyteq.top,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,BLOCK DIGITAL UAB,,NON_COMPLIANT,2026-03-30,,bnka.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,BLOCKFINANXECHAIN,,NON_COMPLIANT,2025-03-03,,blockfinanxechain.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Blocknet Finance UAB,,NON_COMPLIANT,2026-10-27,,bnfex.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,BLOCKWAVE-EXCHANGE,,NON_COMPLIANT,2025-06-09,,blockwave-exchange.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,BMEBEX,,NON_COMPLIANT,2025-09-22,,bmebex.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,BNG373,,NON_COMPLIANT,2026-01-28,,bng373.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,BOOST CAPITAL ACADEMY,,NON_COMPLIANT,2025-07-07,,boostcapitalacademy.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,BOTOPIA FINANCE LTD,,NON_COMPLIANT,2025-03-24,,botopia.finance,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,BPC-FS,,NON_COMPLIANT,2025-03-31,,bcp-fs.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,BRAVIONEX|BRAVIONEXAPP|BRAVIONEX APP,,NON_COMPLIANT,2025-11-03,,bravionexapp.com | bravionexapp.art | bravionexapp.es,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,BRCC,,NON_COMPLIANT,2025-07-07,,brcconsulting.pro,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Brelliozo IA,,NON_COMPLIANT,2026-10-21,,brelliozoia-it.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,BRIGHTVEST,,NON_COMPLIANT,2025-07-14,,brightvest.pro,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,BRIMAX EDGE,,NON_COMPLIANT,2026-04-13,,,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,BTC INCOME,,NON_COMPLIANT,2026-01-19,,,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,BTRADINGS,,NON_COMPLIANT,2026-02-16,,btradings.net,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,BUBBLE DOT FX,,NON_COMPLIANT,2026-03-09,,bubbledotfx.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,BUGLOCON CAPITAL MANAGEMENT (CLONE)|BUGLOCON CAPITAL MANAGEMENT LTD (CLONE),,NON_COMPLIANT,2025-10-06,,bcmgw.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,BULL TRADE CLUB,,NON_COMPLIANT,2025-03-31,,bulltradeclub.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Bvoxed,,NON_COMPLIANT,2025-05-21,,bvoxed.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,BYD SHARES AND STOCKS CORP.,,NON_COMPLIANT,2026-07-06,,bydsharesandstocks.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,C7VIZ,,NON_COMPLIANT,2025-09-16,,c7viz.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Caa871,,NON_COMPLIANT,2025-04-01,,caa871.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,CADRE TRADERS,,NON_COMPLIANT,2025-03-31,,cadre-traders.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,CAMBIOGLOBAL|ALGOTRONAI,,NON_COMPLIANT,2025-10-20,,cambio-global.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,CAPITAL FM,,NON_COMPLIANT,2026-02-16,,capitalfm.io,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,CAPITAL FUNDS LIMITED|CAPITALFUNDSLTD INVESTMENT COMPANY,,NON_COMPLIANT,2026-03-02,,capitalfundsltd.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,CAPITALIKO,,NON_COMPLIANT,2026-02-09,,capitaliko.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,CAPITAL MARKET CORP.,,NON_COMPLIANT,2025-03-24,,capitalmarketcorp.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,CAPITAL PLACE LIMITED,,NON_COMPLIANT,2025-10-20,,capitalplacelimited.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,CAPITALPROBASE.COM,,NON_COMPLIANT,2025-07-07,,capitalprobase.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,CAPITAL TOWER,,NON_COMPLIANT,2025-04-07,,capitaltltd.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,CAPITALX TRADES,,NON_COMPLIANT,2025-10-27,,capitalxtrades.net,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,CAPITUREX,,NON_COMPLIANT,2026-04-13,,,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Cardinemodevo,,NON_COMPLIANT,2026-10-28,,cardinemodevo.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,CASHFLOW FX CONNECT,,NON_COMPLIANT,2025-10-27,,cashflowfxconnect.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,CASTLETNT,,NON_COMPLIANT,2025-03-24,,castle-tnt.org,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,CBITCOIN,,NON_COMPLIANT,2025-03-10,,cbitcoin.info,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Cdx818,,NON_COMPLIANT,2026-03-24,,cdx818.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,CDZG36,,NON_COMPLIANT,2026-10-14,,cdzg36.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Cervo Rendisco,,NON_COMPLIANT,2026-07-22,,cervorendisco.com | cervo-rendisco.com | cervo-rendisco.net | cervo-rendisco.site | cervorendisco-ai.com | cervorendiscoia.com | cervo-rendiscoia.com | cervorendisco-it.click,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Cexrqw.com,,NON_COMPLIANT,2025-07-16,,cexrqw.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,CFI,,NON_COMPLIANT,2025-06-09,,cficoinop.com | cfiexchanges.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,CFSD123,,NON_COMPLIANT,2025-10-22,,cfsd123.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Cfw896,,NON_COMPLIANT,2025-06-04,,cfw896.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,CHAINBLOCKS|SOLTCORP. LTD.,,NON_COMPLIANT,2025-12-09,,chainbl0cks.net | chainblocks.net,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Chainexelonfin,,NON_COMPLIANT,2026-10-28,,chainexelonfin.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,CHAIN FLUX 300,,NON_COMPLIANT,2025-03-17,,chainflux300.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,CHAINSTACKINVEST,,NON_COMPLIANT,2026-03-09,,chainstackinvest.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,CHARM FINANCE,,NON_COMPLIANT,2025-03-10,,charm-finance.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,CITEX TRADING,,NON_COMPLIANT,2025-11-24,,citextradingsystems.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,CITYMEND|CITYMEND MANAGEMENT LIMITED,,NON_COMPLIANT,2025-09-01,,goldenstocks.org,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,CLARO FINLORE,,NON_COMPLIANT,2026-03-02,,claro-finlore.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,CLEAR SKY CAPITAL,,NON_COMPLIANT,2026-10-26,,clearsky-edge.org,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,CLEAR SKY CAPITAL (CLONE),,NON_COMPLIANT,2026-09-28,,clearskycapitalltd.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,CLUSIVE FINANCE,,NON_COMPLIANT,2025-07-21,,clusivefinance.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,CMC GROUP MARKETS,,NON_COMPLIANT,2026-10-13,,c-groupmltd.com | cgroupmltd.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Coailray UAB,,NON_COMPLIANT,2026-11-03,,sends.plus,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,CODEXPRIME.ORG,,NON_COMPLIANT,2025-09-01,,codexprime.org,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,COFRERO GANANCOZ,,NON_COMPLIANT,2026-04-13,,,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,COINAREA IO LTD,,NON_COMPLIANT,2026-02-23,,coinareaioltd.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,CoinBank Exchange,,NON_COMPLIANT,2025-03-04,,coinbankexchange.icu,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,COINDEX LTD,,NON_COMPLIANT,2025-02-25,,coindexltd.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,COIN FACTORY CURRENCY- PLATFORM LTD|COIN FACTORY CURRENCY- PLATFORM,,NON_COMPLIANT,2025-03-24,,coinfactorycurrency-platform.net,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,COINFTX|NEXAMARKETS,,NON_COMPLIANT,2026-04-13,,nexamarkets.es,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,COINFTX|NEXCOINXT,,NON_COMPLIANT,2026-06-29,,nexcoinxt.es,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Coingridr.top,,NON_COMPLIANT,2025-06-25,,coingridr.top,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,COINSTANT|SMIRNOV & SMIRNOV SL,,NON_COMPLIANT,2025-06-09,,coinstant.es | coinstant.exchange,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,COINSTOCK HUB LTD,,NON_COMPLIANT,2025-03-31,,coinstockhub.ltd,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,COINVORA 9.3,,NON_COMPLIANT,2026-11-03,,,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Corona Fondenza,,NON_COMPLIANT,2026-07-22,,coronafondenza.com | corona-fondenza.net,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,CRESCENDO CAPITAL,,NON_COMPLIANT,2025-04-07,,crescendocapital.ltd,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,CREST TAG CAPITAL,,NON_COMPLIANT,2025-09-01,,cresttagcapital.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,CRIPTO HUGO,,NON_COMPLIANT,2025-02-25,,,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,CRYPTGATEMARKET LTD|TRUSTED MARKET,,NON_COMPLIANT,2025-11-24,,cryptgatemarket.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Cryptoin24,,NON_COMPLIANT,2025-11-20,,cryptoin24.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,CRYPTOS STATION|ESTACION DE CRYPTO,,NON_COMPLIANT,2025-10-13,,cryptosstation.cc | cryptosstation.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,CRYPTO VICTOR,,NON_COMPLIANT,2025-03-31,,youtube.com | t.me,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,CRYPTOWELTRADE,,NON_COMPLIANT,2025-06-09,,cryptoweltrade.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,CRYSTAL FINANCES LIMITED,,NON_COMPLIANT,2025-11-03,,crystalfinanceslimited.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Cvetpay UAB,,NON_COMPLIANT,2026-11-03,,cvetpay.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,CVPRIME PRO|CIV,,NON_COMPLIANT,2026-01-12,,cvprimepro.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Dashaxid400,,NON_COMPLIANT,2026-10-28,,dashaxid400.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,DAXLORIZ,,NON_COMPLIANT,2026-06-01,,,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,DEKA-GROUP.COM,,NON_COMPLIANT,2025-09-29,,deka-group.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,DELTA-CAPITAL,,NON_COMPLIANT,2026-11-10,,delta-capital.cfd,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,DERAVEST,,NON_COMPLIANT,2025-07-14,,deravest.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Deroka UAB,,NON_COMPLIANT,2025-03-26,,dtcoin.tech | dtwallet.io | forcedmarketcap.tech,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,DFG789,,NON_COMPLIANT,2025-10-22,,dfg789.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Dfh226,,NON_COMPLIANT,2026-03-24,,dfh226.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,DFH258,,NON_COMPLIANT,2025-10-22,,dfh258.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,DFW222,,NON_COMPLIANT,2026-01-28,,dfw222.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,DIAMOND CAPITAL,,NON_COMPLIANT,2026-10-19,,diamondcapitalhf.com | diamondcapitalhfm.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,DIRECTA ES,,NON_COMPLIANT,2026-11-10,,directa.es,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,DIVINE GLOBAL FX,,NON_COMPLIANT,2025-12-09,,divineglobalfx.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Dobibo,,NON_COMPLIANT,2025-02-12,,dobibo.com | dobibo1.com | dobibo2.com | dbbddrb.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,DOGE TRADERS,,NON_COMPLIANT,2026-02-02,,doge-traders.top,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,DRST78,,NON_COMPLIANT,2025-07-30,,drst78.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Druvaxio,,NON_COMPLIANT,2025-12-12,,druvaxio-invest.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,DSG158,,NON_COMPLIANT,2025-10-22,,dsg158.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,DSHS82,,NON_COMPLIANT,2025-12-03,,dshs82.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,DSS776,,NON_COMPLIANT,2025-07-10,,dss776.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,DSXS,,NON_COMPLIANT,2025-12-22,,dsxs.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,DTSocialize Holding PLC,,NON_COMPLIANT,2025-03-26,,dtsmoney.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,DTX EXCHANGE,,NON_COMPLIANT,2025-03-31,,dtxexchange.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,DUTT APP,,NON_COMPLIANT,2026-04-27,,,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Dxago,,NON_COMPLIANT,2026-06-29,,dxago.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,DXGE85,,NON_COMPLIANT,2026-06-24,,dxge85.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,DXZ175,,NON_COMPLIANT,2025-10-22,,dxz175.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,DYNASTY TRADE,,NON_COMPLIANT,2025-07-21,,dynasty-trade.ltd,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,EA MASTER FUNDED,,NON_COMPLIANT,2026-02-23,,eamasterfunded.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,EASYALGO,,NON_COMPLIANT,2025-01-13,,easy-algo.ai | easy-algox.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Egalite.bond,,NON_COMPLIANT,2025-04-30,,egalite.bond,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Egplus.vip,,NON_COMPLIANT,2025-04-30,,egplus.vip,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,EJLTD PRO APP|BONDSPAN APP|XEVATRON PRO APP|ADASON GLOBAL LIMITED|GOUPHASE APP|AIRFLOW APP,,NON_COMPLIANT,2026-07-27,,,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,ELDROS LUTHARIS,,NON_COMPLIANT,2026-05-18,,eldroslutharis.org | eldros-lutharis-app.com | eldros-lutharis.com | eldroslutharis-es.com | eldroslutharis.es | eldroslutharis.info,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,ELEGANTOPEX,,NON_COMPLIANT,2025-02-25,,elegantopex.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,ELITE-TECHAI,,NON_COMPLIANT,2025-06-09,,elite-techal.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,EL TORO RICO,,NON_COMPLIANT,2025-03-03,,eltororico.info,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Entratezza,,NON_COMPLIANT,2026-04-02,,entratezza.com | entratezza-ia.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,ENTREPRENEUR PRICESMARKET,,NON_COMPLIANT,2026-02-16,,entrepreneurpricesmarket.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,EPIC FX TRADE,,NON_COMPLIANT,2026-01-12,,epicfxtrade.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Epic Maxalt Neo,,NON_COMPLIANT,2026-05-06,,elapidpcsf.cc,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,ERE316,,NON_COMPLIANT,2026-01-28,,ere316.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Erw326,,NON_COMPLIANT,2026-04-30,,erw326.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,ERY357,,NON_COMPLIANT,2025-07-10,,ery357.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Eryxavin,,NON_COMPLIANT,2026-04-02,,eryxavin.net | eryxavin.org | eryxavinit.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,ESTABLE COREXIS,,NON_COMPLIANT,2026-06-29,,estable-corexis.com | estable-corexis-app.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,ESTABLE COREXIS|EDGE AMISTO,,NON_COMPLIANT,2026-06-29,,edge-amisto.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Etww78,,NON_COMPLIANT,2026-04-30,,etww78.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Euchanges UAB,,NON_COMPLIANT,2026-11-03,,orizon.finance,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,EURO CAPITAL EAF (CLONE),,NON_COMPLIANT,2026-10-05,,eurocapitaleaf.fund,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,EUROCORPORATE ASSET MANAGEMENT,,NON_COMPLIANT,2026-05-25,,eurocorporate-asset-management.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Europe Exchange UAB,,NON_COMPLIANT,2026-11-03,,uabexchange.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,EVER TRUST GAIN,,NON_COMPLIANT,2025-09-15,,evertrustz-gain.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,EVIA PRO APP|EVIA PRO,,NON_COMPLIANT,2025-09-22,,,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,EVO CAPITAL|EVOLUX CAPITAL,,NON_COMPLIANT,2026-01-12,,tregfinance.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,EwdS66,,NON_COMPLIANT,2026-04-30,,ewds66.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,EWQ778,,NON_COMPLIANT,2025-09-16,,ewq778.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,EWTD55,,NON_COMPLIANT,2026-06-24,,ewtd55.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,EXACTO CREDITANT|EXACTO-CREDITANT,,NON_COMPLIANT,2026-06-08,,,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,EXCESSIVE TRADE,,NON_COMPLIANT,2026-01-19,,excessivetrade.live,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,EXCHSEC,,NON_COMPLIANT,2026-10-13,,exchsec.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,EZWQ66,,NON_COMPLIANT,2026-10-14,,ezwq66.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Fameexn,,NON_COMPLIANT,2025-02-12,,fameexn.top | fameexn.com | fameexe.top | fameexj.top,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,FASATGH,,NON_COMPLIANT,2026-02-09,,fasatgh.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,FERNRISE,,NON_COMPLIANT,2025-04-28,,fernrise.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,FFSLTD LIMITED|FXFINANCIAL|FX FINANCIAL,,NON_COMPLIANT,2026-07-06,,ffsltd.co,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Fgd326,,NON_COMPLIANT,2026-03-24,,fgd326.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,FGJ329,,NON_COMPLIANT,2025-12-03,,fgj329.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,FHD016,,NON_COMPLIANT,2026-01-28,,fhd016.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,FHF326,,NON_COMPLIANT,2026-06-24,,fhf326.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,FIATBIT FINANCIAL TECHNOLOGY CO. LIMITED,,NON_COMPLIANT,2025-12-22,,fiatbit.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,FIMATRON,,NON_COMPLIANT,2025-10-27,,fimatron.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,FINACIX,,NON_COMPLIANT,2025-06-09,,finacix.de,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,FINANCECHAINGLOB,,NON_COMPLIANT,2025-06-09,,financechainglob.net,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,FINOVEXPRO,,NON_COMPLIANT,2026-06-08,,,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,FINTRADIX,,NON_COMPLIANT,2025-12-22,,fin-tradix.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,FINTXPERT|FIDUCIARY INTERNATIONAL LTD,,NON_COMPLIANT,2026-03-09,,fint-xpert.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,FIRSTRADERS,,NON_COMPLIANT,2025-07-21,,firstraders.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Flandenzo,,NON_COMPLIANT,2026-07-22,,flandenzo.com | flandenzoia.net | flandenzo-it.org | flandenzoia.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Flex Market Option,,NON_COMPLIANT,2026-12-09,,flexmarketoption247.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Flipchain UAB,9845009DC2IB0EV1D425,NON_COMPLIANT,2026-10-27,,flipchain.io,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,FLOS CAPITAL,,NON_COMPLIANT,2026-02-23,,floscapital.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,FMYCOIN,,NON_COMPLIANT,2026-10-26,,fmycoin.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,FOREVER YOU PROFIT,,NON_COMPLIANT,2025-06-09,,foreveryouprofit.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,FORTAROX,,NON_COMPLIANT,2026-03-30,,fortarox.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Forte Valbit,,NON_COMPLIANT,2026-05-14,,fortevalbit.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,FORTUMHOLDINGS.LTD,,NON_COMPLIANT,2025-12-09,,fortumholdings.ltd,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,FORTUNEX GLOBAL,,NON_COMPLIANT,2025-10-27,,fortunexglobal.org,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Fortunezza,,NON_COMPLIANT,2026-04-02,,fortunezza.com | fortunezza.org,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,FP STOCKS MARKETS|FP LTD,,NON_COMPLIANT,2025-10-06,,fpstocksmarkets.global,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Frame 2U Avapro,,NON_COMPLIANT,2026-04-02,,frame-2u-avapro.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,FRONTIER MARGINS,,NON_COMPLIANT,2026-04-20,,frontiermargins.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,FTOKRENIX,,NON_COMPLIANT,2026-05-25,,ftokrenix.com | ftokrenix-es.net,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,FundFy Investment Club UAB,8945004KA01ECR292U16,NON_COMPLIANT,2026-11-03,,fundfy.io,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,FX808,,NON_COMPLIANT,2025-12-09,,fx808.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,FXASSURE LIMITED,,NON_COMPLIANT,2025-07-07,,fxassureltd.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,FX CALLE,,NON_COMPLIANT,2026-03-09,,fxcalle.com | fxcalle.net,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,FXPRIMEHOLDINGS,,NON_COMPLIANT,2025-03-24,,fxprimeholdings.co,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,FX TRADA|VIFOREX,,NON_COMPLIANT,2026-04-13,,viforex.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,GAIN FX HUB,,NON_COMPLIANT,2026-01-12,,gainfxhub.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,GAIN WHEAL FUNDS,,NON_COMPLIANT,2025-07-21,,gainwhealfundslimited.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,GALAXY DIGITAL SP,,NON_COMPLIANT,2025-12-09,,galaxy-digitsp.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,GALIDIX,,NON_COMPLIANT,2026-04-20,,galidix.com | galidix-v3.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,GATEWAY AFFILIATE MARKETS|GATEWAYAFFILIATEMARKET,,NON_COMPLIANT,2026-01-19,,gatewayaffiliatemarkets.online,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,GDLP,,NON_COMPLIANT,2026-10-13,,gdlpltd.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,GDY733,,NON_COMPLIANT,2025-07-30,,gdy733.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,GENERATIONTRADE FINTECH SERVICES LTD|GENERATIONTRADE|GENERATIONTRADE COMPANY,,NON_COMPLIANT,2026-06-08,,generationtradecom.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,GFF612,,NON_COMPLIANT,2026-01-28,,gff612.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,GFJ123,,NON_COMPLIANT,2025-12-03,,gfj123.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,GHOST GLOBAL LTD,,NON_COMPLIANT,2026-01-19,,ghostgloballtd.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Gigtaskr,,NON_COMPLIANT,2025-06-25,,gigtaskr.top,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,GJG258,,NON_COMPLIANT,2025-10-22,,gjg258.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,GKJ159,,NON_COMPLIANT,2025-12-03,,gkj159.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Global Dynamic Trade,,NON_COMPLIANT,2026-06-29,,globaldynamictrade.org,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,GLOBALFXTRADE,,NON_COMPLIANT,2025-06-09,,globalfxtrade.net,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,GLOBAL MARKET FX,,NON_COMPLIANT,2026-05-25,,globalmarketfx.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,GLOBAL MARKETS TRADES,,NON_COMPLIANT,2026-02-23,,globalmarketstrades.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,GLOBAL NEXT TRADE,,NON_COMPLIANT,2026-04-27,,gntcapital.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,GLOBAL PLUS APP (CLONE),,NON_COMPLIANT,2026-02-16,,,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,GLOBAL RIFT,,NON_COMPLIANT,2026-10-19,,globalrift-ltd.co | globalrift-limited.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,GLOBALSTOCKS.INFO,,NON_COMPLIANT,2025-09-01,,globalstocks.info,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,GLOBAL TRADESTATION LTD,,NON_COMPLIANT,2025-09-08,,globaltradestationltd.com | globaltradestatiionltd.co,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,GMC ULTRA APP,,NON_COMPLIANT,2026-05-18,,,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,GoFin Technology UAB,,NON_COMPLIANT,2026-11-03,,gofinans.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,GOLDSWORTH FINANCE,,NON_COMPLIANT,2025-09-01,,goldworthfinance.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,GOSUNCM,,NON_COMPLIANT,2025-07-07,,gosuncm.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,GROKR EXCHANGE,,NON_COMPLIANT,2026-01-19,,grokrwaid.com | grokr-lssc.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,GROOT EARNINGS|GROOT EARNINGS LTD,,NON_COMPLIANT,2025-04-07,,grootearnings.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,GROUP CAPITAL HOLDINGS LIMITED (CLONE),,NON_COMPLIANT,2026-09-28,,groupcapital-holdings.limited,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,"GROWELL CAPITAL (CLONE)|GROWELL CAPITAL, INC (CLONE)",,NON_COMPLIANT,2026-05-25,,growell.capital,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,GRT325,,NON_COMPLIANT,2025-09-16,,grt325.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,GVD COINS,,NON_COMPLIANT,2025-11-17,,gvdcoins.com | gvdcoinsing.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Hct685,,NON_COMPLIANT,2025-06-12,,hct685.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,HELLOBIT,,NON_COMPLIANT,2025-10-20,,hellobitese.com | hellobit.cc | hellobit8.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,HERITAGE DIGITAL GRANT,,NON_COMPLIANT,2025-04-14,,heritagedigitalgrant.net,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,HERTH PRO,,NON_COMPLIANT,2025-03-10,,hertermax.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,HGJ258,,NON_COMPLIANT,2026-01-28,,hgj258.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,HILTON-TRADE,,NON_COMPLIANT,2025-07-21,,hilton-trades.sbs,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,HIROSE GLOBAL TRADES,,NON_COMPLIANT,2026-01-12,,hiroseglobaltrades.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Hjk172,,NON_COMPLIANT,2026-04-30,,hjk172.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,HOHO-TRADING,,NON_COMPLIANT,2026-03-09,,hoho-trading.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,HORIZONS 28|HORIZONS28,,NON_COMPLIANT,2026-01-26,,horizons28.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,HOTFXCRYPTO,,NON_COMPLIANT,2025-03-24,,hotfxcrypto.net,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,HREE25,,NON_COMPLIANT,2026-10-14,,hree25.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,HTXcoin-az,,NON_COMPLIANT,2025-03-04,,htxcoin-az.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,HUGO BROKER (CANAL TELEGRAM),,NON_COMPLIANT,2025-10-13,,t.me,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,HUMB UAB,984500DI4B9F1D0E0446,NON_COMPLIANT,2026-11-03,,humb.io,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,HYCM CAPITAL MARKETS,,NON_COMPLIANT,2025-03-17,,hycmcapitalmarkets.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,HYCOINEX,,NON_COMPLIANT,2025-12-09,,hycoinex.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,HYEX TECHNOLOGY,,NON_COMPLIANT,2025-12-22,,hyextech.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,IAXUSS,,NON_COMPLIANT,2025-03-17,,iaxussgroup.com | iaxussgroup.co,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,IBERO AURELIS,,NON_COMPLIANT,2026-10-05,,ibero-aurelis.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,IDCXS CRYPTO GROUP LTD,,NON_COMPLIANT,2026-01-26,,idcxs.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,IFM24,,NON_COMPLIANT,2025-03-17,,ifm247.co,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,IGENIUSFX,,NON_COMPLIANT,2025-07-14,,igeniusfx.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,IG INDEX LIMITED (CLONE),,NON_COMPLIANT,2026-03-23,,ig-indexlimited.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,ILLZY TWIMOBE,,NON_COMPLIANT,2026-11-16,,twimobe.vip,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,I MARKETS TRADE|IMARKETS TRADE (UK) LTD|IMARKETS TRADE GLOBAL|IMARKETS TRADE (EU) LTD,,NON_COMPLIANT,2025-02-25,,imarketstrade.org | imarkets-trade.com | imarkets-trade.one,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,IMAX PL|INTERSOS,,NON_COMPLIANT,2025-12-09,,imaxpl.vip,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,IMMEDIATE FORCE MOB,,NON_COMPLIANT,2026-09-28,,,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,IMMEDIATE LUMINARY|IMMEDIATE LUMINARY ESPAÑA|INSTANT LUMINARY|IMMEDIATE CONNECT,,NON_COMPLIANT,2025-10-27,,,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,IMMEDIATE VISION,,NON_COMPLIANT,2026-09-28,,,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,IncomeMax,,NON_COMPLIANT,2026-10-21,,iincome-max.com | iincomemax.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,INCO-PRO|INCO-PRO LIMITED,,NON_COMPLIANT,2025-12-22,,inco-pro.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,INFINITY BITWAVE|AL SERENITY SYNERGY,,NON_COMPLIANT,2025-07-14,,trading-bot-ai.online,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,INFINITY GLOBAL WEALTH,,NON_COMPLIANT,2025-03-17,,infinityglobalwealth.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,INFOLAST LTD|FINVEST ACADEMY,,NON_COMPLIANT,2026-01-19,,finvest-academy.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,INFURABLOCK,,NON_COMPLIANT,2025-07-14,,infurablock.net | infurablock.cc,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,INMEDIATO NYSTEX,,NON_COMPLIANT,2026-07-20,,inmediatonystex.es,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,"INMOCRYPTO, S.L.",,NON_COMPLIANT,2025-06-09,,inmocrypto.es,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,INSTALMENTFXMINER,,NON_COMPLIANT,2025-06-09,,instalmentfxminer.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,INTERACTIVE PRO LTD,,NON_COMPLIANT,2025-09-15,,interactive-proltd.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Interersos-Interesosf,,NON_COMPLIANT,2025-05-21,,interersosf.org | interersos.org,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Interersos.it,,NON_COMPLIANT,2025-07-16,,interersos.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,INTLBTC,,NON_COMPLIANT,2026-02-09,,intlbtc.es,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,INTLBTC|MHR,,NON_COMPLIANT,2025-12-09,,mhr.lat,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,INVESTAXLEX CHAIN,,NON_COMPLIANT,2025-09-01,,investaxlexchain.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,INVESTING242,,NON_COMPLIANT,2026-02-23,,investing242.net,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,INVESTING IB,,NON_COMPLIANT,2026-06-15,,investingib.com | ib-investing.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,INVESTM|INVEST M GLOBAL LTD,,NON_COMPLIANT,2025-01-13,,investm.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,INVEXO CAPITAL,,NON_COMPLIANT,2025-06-23,,invexo-capital.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,IQUANTUM FLUX,,NON_COMPLIANT,2026-07-20,,iquantumflux.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,IRAFLOXI,,NON_COMPLIANT,2026-01-19,,irafloxi.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,JESUS CRIPTO,,NON_COMPLIANT,2025-09-29,,jesuscripto.es,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Jgcmgs,,NON_COMPLIANT,2026-05-14,,jgcmgs.co,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,JLTWM LTD|JLT WEALTH MANAGEMENT,,NON_COMPLIANT,2025-12-09,,jltwmltd.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,JMY999,,NON_COMPLIANT,2025-10-22,,jmy999.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,JP FINANCIAL LIMITED,,NON_COMPLIANT,2025-03-17,,jp-financial.limited,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Jzmor,,NON_COMPLIANT,2025-10-09,,jzmor.com | jzmor-it57659.com | jzmor-it33583.com | jzmor-it99518.com | jzmor-it52337.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,K9C3Y,,NON_COMPLIANT,2026-10-14,,k9c3y.fr,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Kapidex Nx,,NON_COMPLIANT,2026-04-02,,kapidexnx.net,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,KEPLER IA,,NON_COMPLIANT,2025-10-27,,kepler-ia.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,KMG INVESTMENT MANAGEMENT,,NON_COMPLIANT,2026-04-27,,kmginvmltd.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,KOGOLD,,NON_COMPLIANT,2026-01-19,,kogoldaq.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Kortex,,NON_COMPLIANT,2026-07-08,,kortexbit.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,KSDF12,,NON_COMPLIANT,2026-06-24,,ksdf12.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,KULANIENT,,NON_COMPLIANT,2025-07-07,,kulanient.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,L88159,,NON_COMPLIANT,2025-12-03,,l88159.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,LAGARETTA,,NON_COMPLIANT,2025-11-24,,lagaretta.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,LENOVEXTRADER,,NON_COMPLIANT,2025-03-10,,,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,LEZTRUVINTRADING,,NON_COMPLIANT,2026-11-10,,cryppinv.cc,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,LIBERTY INVESTED LIMITED,,NON_COMPLIANT,2025-03-10,,libertyinvestedlimited.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Liq Finance UAB,,NON_COMPLIANT,2026-11-03,,rize.hk,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,LOCALCOINSWAP,,NON_COMPLIANT,2026-02-16,,localcoinswap.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,LOGIRIUM,,NON_COMPLIANT,2026-03-16,,logirium.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,LONGSHARKS CAPITAL|LONGSHARKS,,NON_COMPLIANT,2025-11-24,,longsharks.com | longsharks.capital,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,LOTMENT CAPITAL,,NON_COMPLIANT,2026-05-25,,lotmentcapital.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,LOTUS WEALTH TRADE,,NON_COMPLIANT,2025-06-09,,lotuswealthtrade.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Lucrumiagroup,,NON_COMPLIANT,2025-12-12,,lucrumiaofficial.co | lucrumiamode.co,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Lucrumiagroup.co,,NON_COMPLIANT,2025-10-09,,lucrumiagroup.co,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Lumex,,NON_COMPLIANT,2025-06-04,,stratoslumex.com | stratoslumex.net,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,LUXURY TRADE LTD,,NON_COMPLIANT,2025-09-01,,luxury-trade.io,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,LWEX,,NON_COMPLIANT,2025-02-10,,lwex.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,LYREASF,,NON_COMPLIANT,2025-07-07,,lyreasf.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,M1gqv,,NON_COMPLIANT,2026-03-24,,m1gqv.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,MAGNATE MARKETS LTD|MAGNATE MARKETS,,NON_COMPLIANT,2026-03-02,,magnatemarkets.net,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,MAGNUMATOR,,NON_COMPLIANT,2026-05-04,,magnumator.com | magnumator.org | magnumator.es,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,MAREA FORTENCIA,,NON_COMPLIANT,2026-09-28,,,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,MARKETAI EXCHANGE,,NON_COMPLIANT,2025-09-22,,marketaiexchange.io,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,MARKET MAKERS MANAGEMENT LTD|MARKET MAKERS,,NON_COMPLIANT,2025-07-14,,marketmakers.cc | marketmakers.website,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,MARKET-TRADING.LTD,,NON_COMPLIANT,2026-02-23,,market-trading.ltd,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Maturesorio,,NON_COMPLIANT,2026-11-19,,maturesorio.com | maturesorio-ai.com | maturesorio-it.net | maturesorio.it | maturesorio-ia.com | maturesorio.org | maturesorio.net | finzy0-id97.sbs,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,MAVQERIS,,NON_COMPLIANT,2025-07-07,,mavqeris.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,MAXI WEALTH,,NON_COMPLIANT,2026-07-20,,maxi-wealth.org,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,M-BITRADE,,NON_COMPLIANT,2025-07-07,,m-bitrade.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,MEDPY APP,,NON_COMPLIANT,2026-03-16,,medipy.org,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,MEGA- CAPITALS,,NON_COMPLIANT,2025-04-28,,mega-capitals.org,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,MELLO TRADE,,NON_COMPLIANT,2025-10-13,,mellotrade.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,MERVIXBIT,,NON_COMPLIANT,2026-04-20,,mervixbit-sag.com | mervixbit-pov.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,META-STOCK TRADERS.,,NON_COMPLIANT,2025-07-21,,meta-stocktraders.org,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,METRO CHAIN FINANCE|METROCHAIN FINANCE,,NON_COMPLIANT,2026-02-16,,metrochainfinance.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,MEXC Global,,NON_COMPLIANT,2025-09-16,,mexc.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,MGSEXC,,NON_COMPLIANT,2025-12-09,,mgsexc.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,MJU567,,NON_COMPLIANT,2025-07-30,,mju567.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,MMKD,,NON_COMPLIANT,2025-12-22,,mmkdq.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,MONEX MARKETS,,NON_COMPLIANT,2026-05-25,,monexmarket.cc,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,MONEX MARKETS (CLONE),,NON_COMPLIANT,2026-11-03,,monex-markets.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,MONOVEX|MONOVEX LTD,,NON_COMPLIANT,2025-07-14,,monovex.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,MOONFARE,,NON_COMPLIANT,2026-05-25,,moonfareltd.io,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,MRX CAPITAL|MRX CAPITAL LIMITED|MRX CAPITAL TRADING,,NON_COMPLIANT,2025-10-13,,mrxcapitaltrading.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,MSCEX,,NON_COMPLIANT,2025-12-09,,msccex.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,MULTI-ASSET FINANCE|MULTI-AF,,NON_COMPLIANT,2026-03-16,,multi-af.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,MultiExchange UAB,,NON_COMPLIANT,2026-11-03,,multiexc.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,MY ETHER WALLET|MEW,,NON_COMPLIANT,2026-06-22,,myetherwallet.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,MYINVESTOR.LTD,,NON_COMPLIANT,2026-07-27,,myinvestor.ltd,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,NAKAMA PARTNERS,,NON_COMPLIANT,2026-03-09,,nakamapartners.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,NERO,,NON_COMPLIANT,2026-03-30,,neroplc.pro,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,NERVALOX 7.2 PRO,,NON_COMPLIANT,2026-06-01,,,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,NETWEALTH,,NON_COMPLIANT,2025-07-21,,netwealth-invest.xyz,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,NETWORK CAPITAL LTD,,NON_COMPLIANT,2025-03-31,,network-capital-partners.com | networkcapital-partnersltd.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,NEW WORLD REALM,,NON_COMPLIANT,2026-11-16,,newworldrealm.online | newworldrealm.tech | newworldrealm.shop | newworldrealm.site | newworldrealm.cloud,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,NEXALIA AI|NEXALIA-AI,,NON_COMPLIANT,2025-09-29,,nexalia-ai.com | nexalia-aiapp.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,NEXCOINX|COINFTX,,NON_COMPLIANT,2026-02-09,,nexcoinxq.es,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,NEXIPESSO,,NON_COMPLIANT,2026-04-20,,nexipesso.es | nexi-pesso.org | nexi-pesso.net,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,NEXIRONTRADER 2.1 FLEX,,NON_COMPLIANT,2026-02-23,,nexirontrader.net,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Nextrize Invest,,NON_COMPLIANT,2026-09-15,,nextrize.org | trck-oklomin.info,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,NEXUS 500,,NON_COMPLIANT,2025-04-14,,nexus500.net,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,NEXUS TRADE,,NON_COMPLIANT,2025-07-28,,nexustrade.company,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,NFS MKS,,NON_COMPLIANT,2025-03-24,,nfsmks.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,NICESSENCECAPITALVENTURES,,NON_COMPLIANT,2026-03-09,,nicessencecapitalventures.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,NIFROL,,NON_COMPLIANT,2026-11-10,,nifrol.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,NITROPRIME,,NON_COMPLIANT,2026-02-09,,nitroprime-capitaltrades.net,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Niufo,,NON_COMPLIANT,2025-11-20,,niufo.co,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,NOVACOLL FDN,,NON_COMPLIANT,2026-02-09,,novacollfdn.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Novaris Capital,,NON_COMPLIANT,2026-12-09,,novaris-capitallimited.cfd,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,NOVA TRADE,,NON_COMPLIANT,2026-03-16,,nova-trade.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,NOVA TRADE CORE (CLONE),,NON_COMPLIANT,2025-07-07,,,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,OASISBF,,NON_COMPLIANT,2026-05-25,,oasisbf.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,OASIS TRADING,,NON_COMPLIANT,2025-01-27,,oasistrade.net,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,OCTOFINTRADE (CLONE),,NON_COMPLIANT,2025-12-15,,octofin.co,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Ofuyc,,NON_COMPLIANT,2025-10-15,,ofuyc.com | ofuyc-32516it.com | ofuyc-55337it.com | ofuyc-23166it.com | ofuyc-33111it.com | ofuyc-83255it.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,OLYMPUSCAPITAL (CLONE)|OLYMPUS CAPITAL LIMITED (CLONE),,NON_COMPLIANT,2026-08-31,,olympus-capitallimited.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,OMINECOIN LIMITED,,NON_COMPLIANT,2025-03-31,,ominecoinlimited.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,OMIN FX,,NON_COMPLIANT,2025-10-27,,ominfx.pro,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,ONECITYTRADING,,NON_COMPLIANT,2025-09-22,,onecitytrading.co,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,ONE MILLION TEAM,,NON_COMPLIANT,2025-12-22,,onemillion.team,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,ONENCORE|BCG INVESTMENTS LIMITED,,NON_COMPLIANT,2025-10-06,,onencore.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,ONE ROYAL FX,,NON_COMPLIANT,2025-10-27,,oneroyalfx.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,ONLINE MARKET EXCHANGE,,NON_COMPLIANT,2025-06-23,,onlinemarketexchange.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,OPENTRADING PLATFORM,,NON_COMPLIANT,2026-02-23,,opentrading-platform.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,OPTIMALFXMARKET,,NON_COMPLIANT,2025-03-24,,optimalfxmarket.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,OPTIMAL PATH GROUPS,,NON_COMPLIANT,2025-09-08,,optimalpathgroupsx.online,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,OPTIMUMCRYPTOEXPERTS,,NON_COMPLIANT,2025-03-24,,optimumcryptoexperts.org,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,OPTION FLOWS TRADE,,NON_COMPLIANT,2026-02-23,,optionflowstrade.pro,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,OPTION FOREX TRADERS,,NON_COMPLIANT,2025-03-31,,optionforextraders.pro,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Orange stream UAB,,NON_COMPLIANT,2026-11-03,,cryptoorange.lt,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Orolonix-invest.com - Cyberirfy.icu,,NON_COMPLIANT,2025-10-15,,orolonix-invest.com | cyberirfy.icu,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,ORVEZTIL,,NON_COMPLIANT,2026-07-13,,,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Oxelvian,,NON_COMPLIANT,2026-04-02,,oxelvian.it | oxelvian.net | oxelvian.io | oxelvian.tech | oxelvian-it.net,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,PAIRS EXCHANGE,,NON_COMPLIANT,2025-07-21,,pairsignalexchange.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,PASS INVESTMENT MANAGERS,,NON_COMPLIANT,2025-11-24,,pass-im.io | passinvestmentmanagers.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Patrimera,,NON_COMPLIANT,2026-05-06,,bircholtless.top | econmilanozone88.pro | romatrendix.xyz,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Paycraftv.top - Paycraftn.top,,NON_COMPLIANT,2025-03-04,,paycraftv.top | paycraftn.top,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,PEACE WORLD TRUST BROKER,,NON_COMPLIANT,2025-03-24,,peaceworldtb.live,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,PEDRO ASSET MANAGEMENT,,NON_COMPLIANT,2025-10-13,,pedroasset.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,PELKRUVILANZ,,NON_COMPLIANT,2026-09-21,,pelkruvilanz.es,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,PHANTOM INVESTMENTS LIMITED (CLONE),,NON_COMPLIANT,2026-03-16,,phantominvestltd.ltd,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,PIEDRALUZ MONVEX,,NON_COMPLIANT,2026-06-01,,,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,PINNACLASSTS,,NON_COMPLIANT,2025-07-07,,pinnaclassts.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,PIXOINVEST,,NON_COMPLIANT,2025-03-10,,pixoinvest.me,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,PLATAFORMA ATLAS INVESTED LIMITED (CLONE),,NON_COMPLIANT,2026-07-13,,atlas-investedlimited.ltd,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,PLATINUM STOCK TRADE,,NON_COMPLIANT,2025-07-14,,platinumstocktrade.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,POD Europe UAB,,NON_COMPLIANT,2026-11-03,,partofdream.io,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,POLNARO,,NON_COMPLIANT,2026-04-20,,polnaro.top,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Portafica,,NON_COMPLIANT,2026-05-06,,rowanbarrowty.pro | synthiumd.pro | florentiad.info | designlabyu.top | marketpulsehubx.top | italinsightpro.top | marketpulserf.info | travelnetty.pro | meridianad.info | borealhub.pro | clariseline.top | truewarmheartedpath.pro | truelightbeamd.pro | mindsparklety.info | spiritsweetbalanceup.top,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,PPC FINANCE,,NON_COMPLIANT,2025-09-15,,ppc.finance,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,PRECISION FX,,NON_COMPLIANT,2025-10-27,,precisionfx.org,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,PRIMED FINANCE,,NON_COMPLIANT,2025-09-15,,primedfinance.io,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,PRIME NES TRADE,,NON_COMPLIANT,2026-02-23,,primenestrade.live,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,PRIME XCHANGE,,NON_COMPLIANT,2025-04-28,,prime-xchange.org,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,PRO BIZ MARKETING,,NON_COMPLIANT,2025-03-17,,probizmarketing.pro,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,PROFARO TRADE (CLONE),,NON_COMPLIANT,2026-05-18,,profaro-trade.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,PROFITWAVE|PROFITWAVE CORP.,,NON_COMPLIANT,2025-03-10,,profitwave.cc,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,PROFOREXTRADINGS|PROFOREXTRADINGS INC,,NON_COMPLIANT,2025-11-24,,proforextradings.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,PROQUANTUM AI|PROQUNTUM AI,,NON_COMPLIANT,2025-02-25,,,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,PROVECHALVO,,NON_COMPLIANT,2026-11-16,,provechalvo.es,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Pxm266,,NON_COMPLIANT,2025-06-04,,pxm266.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,QUANTUM AI PLATFORMS|BITCOIN BANK SPAIN|BITCOIN BANK|BITCOIN BANK ESPAÑA,,NON_COMPLIANT,2025-10-20,,bitcoinbankspain.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,QUANTUM BANC,,NON_COMPLIANT,2026-04-27,,quantum-banc.world,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,QUANTUM FINANCIAL SYSTEM|QFS,,NON_COMPLIANT,2025-04-14,,qfs.best,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,QUANTUMTRADINGC,,NON_COMPLIANT,2025-03-24,,quantumtradinc.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,QUICK-COIN,,NON_COMPLIANT,2026-11-16,,quick-coin.net,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,R4MOX,,NON_COMPLIANT,2025-10-22,,r4mox.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,RAISE GRID AI,,NON_COMPLIANT,2026-03-30,,raisegridai.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Rango Opularis,,NON_COMPLIANT,2026-04-02,,rangoopularis.net | rangoopularis.com | rangoopularis-ai.com | rango-opularis.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,RAPID TRADE,,NON_COMPLIANT,2025-04-07,,rapidtethertrade.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,REAL VISION|REALVPRO,,NON_COMPLIANT,2026-03-16,,realvpro.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,REG775,,NON_COMPLIANT,2026-06-24,,reg775.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,RENAITECH AI,,NON_COMPLIANT,2025-12-15,,premiumrenaitech-ai.vip,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,RENDISTERO,,NON_COMPLIANT,2026-11-16,,rendistero.com.es | rendistero.com | es-rendistero.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Renditanzia,,NON_COMPLIANT,2026-11-04,,renditanziait.com | renditanzia-it.com | renditanziaai.com | renditanziaaibot.com | renditanziabot.com | renditanzia.xyz | renditanziaofficial.com | renditanzia.online | renditanzia.sbs | renditanzia.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Rer221,,NON_COMPLIANT,2026-03-24,,rer221.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,RER885,,NON_COMPLIANT,2026-06-24,,rer885.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Reversal Investment Group,,NON_COMPLIANT,2026-07-08,,reversalsimgroup.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,RIQUEZA TRADEWISE,,NON_COMPLIANT,2026-06-22,,riqueza-tradewise.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,ROCA CRESCORE,,NON_COMPLIANT,2026-04-20,,rocacrescore.es | rocacrescore.net | rocacrescore.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,RSD996,,NON_COMPLIANT,2026-06-24,,rsd996.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Rtut62,,NON_COMPLIANT,2026-04-30,,rtut62.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,RYE036,,NON_COMPLIANT,2025-12-03,,rye026.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,RYE326,,NON_COMPLIANT,2025-12-03,,rye326.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,RYR888,,NON_COMPLIANT,2025-10-22,,ryr888.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,SARANDI TRADE,,NON_COMPLIANT,2026-01-19,,saranditrade.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Sdd316,,NON_COMPLIANT,2026-04-30,,sdd316.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Sdf837,,NON_COMPLIANT,2025-04-01,,sdf837.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Sdh878,,NON_COMPLIANT,2025-06-12,,sdh878.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,SDS031,,NON_COMPLIANT,2026-01-28,,sds031.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,SDS323,,NON_COMPLIANT,2026-06-24,,sds323.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,SDTG99,,NON_COMPLIANT,2026-06-24,,sdtg99.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,SENECA APP,,NON_COMPLIANT,2025-07-28,,senecapp.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,SENTINUM LTD|BITCOINHYPER LTD|BITCOIN HYPER,,NON_COMPLIANT,2026-01-19,,bitcoinhyper.com | bitcoinhyper.ltd,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,SENVIX,,NON_COMPLIANT,2025-10-20,,,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,SERIAGLOBAL,,NON_COMPLIANT,2025-07-21,,seriaglobal.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,SFS854,,NON_COMPLIANT,2025-09-16,,sfs854.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,SIS CAPITAL PARTNERS,,NON_COMPLIANT,2025-06-09,,siscp.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,SJCJ11,,NON_COMPLIANT,2025-12-03,,sjcj11.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,SKELVURIZONT,,NON_COMPLIANT,2026-09-21,,skelvurizont.es,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Skillnexp,,NON_COMPLIANT,2025-06-12,,skillnexp.top,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Smartbitboost,,NON_COMPLIANT,2026-10-28,,smartbitboost.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,SNORTER,,NON_COMPLIANT,2026-04-20,,snortertoken.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,SOLARTECNA,,NON_COMPLIANT,2026-01-19,,solartecna.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,SOLLVENTIS (CLONE),,NON_COMPLIANT,2026-08-31,,sollventis.com | sollventis.net | riggily-unfrozis.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,SOLVENCY DIGITAL MARKET,,NON_COMPLIANT,2026-04-13,,solvencydigitalmarkets.live,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Solvexpulse53ai,,NON_COMPLIANT,2026-10-28,,solvexpulse53ai.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Sovriapro,,NON_COMPLIANT,2026-10-28,,sovriapro.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Spazio Finanziario,,NON_COMPLIANT,2025-03-04,,spaziofinanziario.com | spaziofinanziario.pro,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,SPEED BIT TRADER,,NON_COMPLIANT,2025-11-03,,speedbitrader.pro,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,SPIRAL CAPITAL|SPIRAL CAPITAL INVESTMENT,,NON_COMPLIANT,2025-03-17,,spiralcapinv.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,SPOT +15 DANREX,,NON_COMPLIANT,2026-04-13,,spot15xdanrex.org | spot15xdanrex.es | spot15-xdanrex.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,SRINVA,,NON_COMPLIANT,2026-05-11,,srinvaltd.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,STABILE 7.0 KINJER,,NON_COMPLIANT,2026-05-25,,stabile70kinjer.es,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,STAKE +0.9 MAXALT|STAKE 0.9 MAXALT,,NON_COMPLIANT,2026-06-29,,,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,STAMFORD FINANCE,,NON_COMPLIANT,2026-01-26,,stmfrd-finance.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,STANBIC HERITAGE,,NON_COMPLIANT,2026-02-16,,stanbicheritage.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,STARDEER,,NON_COMPLIANT,2026-06-29,,stardeer.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,STARKFXSIGNAL,,NON_COMPLIANT,2025-06-09,,starkfxsignals.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,STATIC PIPS,,NON_COMPLIANT,2025-03-10,,staticpips.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,STDFX,,NON_COMPLIANT,2025-09-01,,stdfx.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Stock Credit Wallet,,NON_COMPLIANT,2025-03-04,,stockcreditwallet.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,STOCKET,,NON_COMPLIANT,2025-02-17,,stocket.net,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,STOCK FUNDS|STOCK FUNDS LIMITED,,NON_COMPLIANT,2025-03-31,,stock-fund.ltd,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,STOCKMARKETANALYSIS,,NON_COMPLIANT,2025-11-24,,stockmarketanalysis.live,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,STOCX AI,,NON_COMPLIANT,2025-06-23,,,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,STRATEGIC ADVISERS,,NON_COMPLIANT,2026-06-08,,strategic-advisers.org | strategicadvisers.tech,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,STREAM AMRIX 400|STREAM AMRIX 600,,NON_COMPLIANT,2025-11-03,,,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,STREAM CAPITAL INVEST,,NON_COMPLIANT,2025-07-21,,streamcapitalinvest.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Stream Herplex Nx,,NON_COMPLIANT,2026-05-06,,shaftdwke.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,SUISSE EQUITY,,NON_COMPLIANT,2026-02-16,,suisseequity.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,SUMMIT CAPITAL (CLONE),,NON_COMPLIANT,2026-05-11,,summit-capital.io,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,SUPERAI|SUPER AI INC.|SUPERAI TRADING INVESTMENT CO. LTD.,,NON_COMPLIANT,2025-07-14,,superai.homes | superai.pw | superai.works | superai.cfd,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,SURGIRUX,,NON_COMPLIANT,2025-03-17,,surgirux.pro,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,SWAPFXTRADE,,NON_COMPLIANT,2025-07-21,,swapfxtrade.net,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,SWIFTPAY X|CHRONOTRADEX,,NON_COMPLIANT,2026-03-30,,swiftpayx.click,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,SWIFT PRO TRADES|SWIFT PRO TRADES INC,,NON_COMPLIANT,2025-12-01,,swiftprotrades.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,SWIFT TRADE FX,,NON_COMPLIANT,2025-12-01,,swifttradefx.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Swipelux OÜ,,NON_COMPLIANT,2026-11-18,,swipelux.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,SWIPHTFX,,NON_COMPLIANT,2025-07-07,,swiphtfx.live,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,SWISS PRO 24,,NON_COMPLIANT,2025-09-29,,24proswiss.org,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,SWIZZ INVESTMENT OPTIONS LIMITED|SWIZZ INVESTMENT OPTIONS LTD|SWIZZINVESTMENT OPTION,,NON_COMPLIANT,2025-03-24,,swizzinvestmentoption.live,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Sxr922,,NON_COMPLIANT,2025-06-25,,sxr922.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,SYBZ,,NON_COMPLIANT,2025-04-01,,sybzgroup.co,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Syk755,,NON_COMPLIANT,2025-06-04,,syk755.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,SYNCORD|NIMBUS,,NON_COMPLIANT,2025-01-13,,nimbusplatform.io,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,SYNDARITRADER,,NON_COMPLIANT,2025-03-31,,,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,SYNERGY ASSETS,,NON_COMPLIANT,2026-02-09,,synergyassets.biz | synergy-assets.biz,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,TANZORA,,NON_COMPLIANT,2026-02-16,,tanzora.io,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,TARILLIUM,,NON_COMPLIANT,2026-03-23,,tarillium.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,TENABILITY,,NON_COMPLIANT,2026-02-23,,tnbex.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,TERRA X,,NON_COMPLIANT,2025-11-17,,terraxvip.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,TESORIANZA,,NON_COMPLIANT,2026-07-06,,tesorianzaia.com | tesorianza-ia.com | tesorianza.es,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Tesorvenza,,NON_COMPLIANT,2026-10-28,,tesorvenza.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Tmxa,,NON_COMPLIANT,2025-06-04,,60yg.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,TMXC,,NON_COMPLIANT,2025-07-28,,qq339.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,TNT788,,NON_COMPLIANT,2025-07-30,,tnt788.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,TNT882,,NON_COMPLIANT,2025-07-10,,tnt882.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,TOFRO EXCHANGE,,NON_COMPLIANT,2025-09-08,,tofro.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,TONWEX UAB,894500P8WM0P9VCBYI09,NON_COMPLIANT,2026-10-27,,tonwex.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,TP-IA,,NON_COMPLIANT,2025-06-09,,tp-ia.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,TRADE DIAMOX,,NON_COMPLIANT,2026-02-23,,tradediamox.org,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,TRADE ESPAÑOL|TRADEXESPANOL|TRADE ESPANIOL|TRADE X ESPAÑOL,,NON_COMPLIANT,2026-01-19,,tradexespanol.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,TRADE SMART X,,NON_COMPLIANT,2025-12-09,,tradesmartx.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,TRADESTATE,,NON_COMPLIANT,2025-01-13,,trade-state.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,TRADEXTRON,,NON_COMPLIANT,2025-10-27,,tradextron.org,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,TRADING2I2SPANIA|TRADING 2I2 ESPAÑA|TRADING2I2ESPANIA,,NON_COMPLIANT,2025-11-17,,trading2i2espania.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,TRADINGEUROPEBV (CLONE),,NON_COMPLIANT,2026-05-11,,tradingeuropebv.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,TRAMO VALTRION,,NON_COMPLIANT,2026-06-08,,tramo-valtrion.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,TRIUMPACCESSION,,NON_COMPLIANT,2026-06-08,,triumpaccession.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,TRIVE-247,,NON_COMPLIANT,2025-07-14,,trive-247.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,TRUST CHAIN CAPITAL,,NON_COMPLIANT,2026-03-09,,trustchaincapital.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,TRUSTFXPRO,,NON_COMPLIANT,2025-07-21,,trustfxpro.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,TRUT88,,NON_COMPLIANT,2026-06-24,,trut88.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,TSA-MARKETS,,NON_COMPLIANT,2025-07-14,,tsa-markets.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,TSQ INVESTMENT GROUP LTD,,NON_COMPLIANT,2025-07-28,,tsqinvestmentgroup.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,TS VERTEX LLC,,NON_COMPLIANT,2025-09-01,,tscsu.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,TUT551,,NON_COMPLIANT,2025-09-16,,tut551.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,TUU158,,NON_COMPLIANT,2026-01-28,,tuu158.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,TYT827,,NON_COMPLIANT,2026-06-24,,tyt827.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,TYU105,,NON_COMPLIANT,2026-01-28,,tyu105.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,"UAB ""Coincierge holdings""",,NON_COMPLIANT,2026-11-03,,coincierge.io,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,"UAB ""E-gates""",,NON_COMPLIANT,2026-10-27,,e-gates.io,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,UAB IO Ready,,NON_COMPLIANT,2026-11-03,,bitreadypay.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,UAB ROQQU TECHNOLOGIES,6488H93NCIV501IU5239,NON_COMPLIANT,2026-11-03,,roqqu.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,"UAB ""Sapion Solution""",,NON_COMPLIANT,2026-11-03,,sapion.org,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,UAB SwiftHorizon,894500NEDIAHQSAMPI59,NON_COMPLIANT,2026-10-27,,swifthorizon.net,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,"UAB ""Unich Global""",,NON_COMPLIANT,2026-11-03,,unich.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,UAB Veetrblox,,NON_COMPLIANT,2026-11-03,,veetrblox.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,UBLEU,,NON_COMPLIANT,2025-09-22,,ubleugroup.co,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Uiu258,,NON_COMPLIANT,2026-03-24,,uiu258.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,UNIONTRADEFUND,,NON_COMPLIANT,2025-09-01,,uniontradefund.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,UPFRONTFXTRADE,,NON_COMPLIANT,2025-07-07,,upfrontfxtrades.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,UTBRA APP,,NON_COMPLIANT,2025-09-08,,butradealaddin.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Uyr968|Fwq367,,NON_COMPLIANT,2025-06-04,,uyr968.it | fwq367.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,VALERO-MARKETS,,NON_COMPLIANT,2026-06-01,,valero-markets.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,VALITRAX,,NON_COMPLIANT,2025-10-13,,valitrax.co,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Valoranco,,NON_COMPLIANT,2026-04-02,,valoranco.com | valoranco.org,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,VALORICA,,NON_COMPLIANT,2025-04-14,,valorica.io,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,VALUE MARKETS,,NON_COMPLIANT,2026-03-23,,value-markets.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Valutixitalia,,NON_COMPLIANT,2026-10-28,,valutixitalia.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,VASSET MANAGEMENT,,NON_COMPLIANT,2025-11-17,,vassetmanagement.net,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,VELORIUM CAPITAL,,NON_COMPLIANT,2025-09-01,,veloriumcap.live,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,VELTIMO-AI|VELTIMO AI,,NON_COMPLIANT,2025-10-20,,veltimo-ai.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Veltrixmax-invest.com - Ayquozeber.com,,NON_COMPLIANT,2025-10-15,,veltrixmax-invest.com | ayquozeber.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,VENATRIXTRADER,,NON_COMPLIANT,2026-02-23,,venatrixtrader.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,VENIXOR TRADER PEAK,,NON_COMPLIANT,2026-02-09,,venixortraderpeak.net,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,VENTRO INVESTMENT PLATFORM LTD,,NON_COMPLIANT,2025-10-27,,ventroinvestmentplatformltd.trade,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,VESTOR PREMIER,,NON_COMPLIANT,2025-04-07,,vestorpremier.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,VEXTRON TRADINGPLATFORM,,NON_COMPLIANT,2025-10-27,,vextrontradingplatform.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,VINS FX,,NON_COMPLIANT,2026-03-02,,vinsfx.xyz,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,VOLTANZA REDILLO|VOLTANZA-REDILLO,,NON_COMPLIANT,2026-06-29,,voltanzaredillo.es,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,VORTEX MOMENTUM,,NON_COMPLIANT,2025-06-23,,,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,VTMARRKETS-LTD|VT-MARKETSLTD|VTMARKETLTD|VTMARKET-LTD|VTMARKETT,,NON_COMPLIANT,2026-11-03,,vtmarrkets-ltd.co | vt-marketsltd.com | vtmarket-ltd.com | vtmarkett.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,WALTON MARKET,,NON_COMPLIANT,2026-05-18,,waltonmarketltd.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Wct pay UAB,,NON_COMPLIANT,2026-11-03,,wctpay.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,WEALTHBULL CAPITALS,,NON_COMPLIANT,2026-02-16,,wealthbullcapitals.net,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,WEALTH HORIZON,,NON_COMPLIANT,2026-01-12,,wealthhorizon.pro,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,WEALTH XANDORIN,,NON_COMPLIANT,2025-07-28,,wealthxandorin.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,WES218,,NON_COMPLIANT,2025-10-22,,wes218.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,WESTEROESALLIED,,NON_COMPLIANT,2026-02-23,,westeroesallied.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,WEXFORD ADVISORY LTD (CLONE),,NON_COMPLIANT,2026-10-19,,wexfordadvisory-ltd.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,White Mint Financial Company s.r.o.,,NON_COMPLIANT,2026-08-25,,algosone.ai,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,WISEFEX INVEST,,NON_COMPLIANT,2025-07-21,,wisefex-invests.ltd,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,WTRADERS LLC|WTRADERS,,NON_COMPLIANT,2025-07-28,,wtraders.net | wtradersworld.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,XB FUTURE|XB GLOBAL TRADING LTD,,NON_COMPLIANT,2026-02-23,,xbfuture.net | cafxmarket.com | xbfuture.pro,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,XB PRIME|MARKETFINANCIALS LIMITED,,NON_COMPLIANT,2026-03-16,,xbprime.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,XH PRO|XH PRO GLOBAL LIMITED|XHPROFX.TOP,,NON_COMPLIANT,2026-02-16,,xhproltd.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,XIROM INVESTMENTS,,NON_COMPLIANT,2026-06-01,,xirominvest.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,XM-SIGNAL,,NON_COMPLIANT,2025-04-28,,xm-signals.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,XNOR TECHNOLOGIES LTD|XNOR,,NON_COMPLIANT,2025-03-31,,xnorai.eu,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,XOARUPRO,,NON_COMPLIANT,2026-03-16,,xoarupro.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Xpay Global UAB,,NON_COMPLIANT,2026-11-03,,xpayglobal.io,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Xrunpelyx,,NON_COMPLIANT,2026-12-09,,xrunpelyx.it | xrunpelyx.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,XTB (CLONE),,NON_COMPLIANT,2026-04-20,,xtb.ac,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,XT.COM,,NON_COMPLIANT,2025-06-09,,xt.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,XTRADING AMG AI,,NON_COMPLIANT,2025-03-03,,xtradingamgai.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,XUR652,,NON_COMPLIANT,2025-07-30,,xur652.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,XY MINERS,,NON_COMPLIANT,2026-02-16,,xyminers.cc | xyminers.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,XZD316,,NON_COMPLIANT,2026-06-24,,xzd316.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Ymg686,,NON_COMPLIANT,2025-06-12,,ymg686.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Ynln.com,,NON_COMPLIANT,2025-09-24,,ynln.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,YQZ585,,NON_COMPLIANT,2025-09-16,,yqz585.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,YTH937,,NON_COMPLIANT,2025-09-16,,yth937.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,YTT975,,NON_COMPLIANT,2025-09-16,,ytt975.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Yue157,,NON_COMPLIANT,2026-04-30,,yue157.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,YUI236,,NON_COMPLIANT,2025-07-30,,yui236.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,YUU369,,NON_COMPLIANT,2026-01-28,,yuu369.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Yuy257,,NON_COMPLIANT,2026-03-24,,yuy257.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Yyt369,,NON_COMPLIANT,2026-04-30,,yyt369.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,YZA335,,NON_COMPLIANT,2025-07-30,,yza335.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,ZAP SOLUTIONS EUROPE SP. Z O. O.|STRIKE,,NON_COMPLIANT,2026-06-08,,strike.me,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,ZBXC APP|ZBXZC,,NON_COMPLIANT,2026-06-29,,zbxzc.cfd,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,ZENEXTRADES.COM,,NON_COMPLIANT,2025-09-01,,zenextrades.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,ZENITH TRADE FINANCE,,NON_COMPLIANT,2026-03-16,,zenithtrade.finance,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,ZENTRIX INC|ZENTRIX,,NON_COMPLIANT,2026-08-31,,zentrix.cfd,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,ZeriaFunding,,NON_COMPLIANT,2026-06-29,,zeriafunding.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,ZeroTrillionWorld,,NON_COMPLIANT,2025-07-10,,zerotrillionworld.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,ZGV796,,NON_COMPLIANT,2025-07-10,,zgv796.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,ZIRCON FX LIMITED,,NON_COMPLIANT,2025-03-31,,zirconfx.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,ZSYSC,,NON_COMPLIANT,2026-10-13,,zsysc.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,ZUMOTECH FINANCE,,NON_COMPLIANT,2025-06-09,,zumotechfinance.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,ZZCoin,,NON_COMPLIANT,2025-10-15,,zzcoingy.com,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
+ESMA_MICA_NCA,EU,Zzx726,,NON_COMPLIANT,2026-04-30,,zzx726.it,https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv
