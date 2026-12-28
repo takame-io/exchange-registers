@@ -1,4 +1,10 @@
 change_id,observed_date,effective_date,registry,jurisdiction,kind,entity_name,permalink,source_url
+cmy7m9rkf069bgmpfcuecuzjn,2026-12-28,,AFSA_KZ,KZ,revoked,,https://takame.io/en/changes/cmy7m9rkf069bgmpfcuecuzjn,https://publicreg.myafsa.com/licence_details/AFSA-G-LA-2024-0008/
+cmy7m9qyn065jgmpfg89yqg4u,2026-12-28,,BAFIN_DE,DE,removed,,https://takame.io/en/changes/cmy7m9qyn065jgmpfg89yqg4u,https://portal.mvp.bafin.de/database/InstInfo/institutDetails.do?cmd=loadInstitutAction&institutId=156958
+cmy7m92x001rmgmpfb9oyngna,2026-12-28,,VARA_AE,AE,detail,,https://takame.io/en/changes/cmy7m92x001rmgmpfb9oyngna,https://www.vara.ae/en/licenses-and-register/public-register/
+cmy7m90q100w3gmpfgw6lcsn2,2026-12-28,,FSA_JP,JP,detail,コインチェック株式会社,https://takame.io/en/changes/cmy7m90q100w3gmpfgw6lcsn2,https://www.fsa.go.jp/menkyo/menkyoj/kasoutuka.xlsx
+cmy7m90q000w2gmpf52j291hz,2026-12-28,,FSA_JP,JP,detail,FINX JCrypto株式会社,https://takame.io/en/changes/cmy7m90q000w2gmpf52j291hz,https://www.fsa.go.jp/menkyo/menkyoj/kasoutuka.xlsx
+cmy7m90pw00w1gmpf4hk21xl2,2026-12-28,,FSA_JP,JP,detail,SBI VCトレード株式会社,https://takame.io/en/changes/cmy7m90pw00w1gmpf4hk21xl2,https://www.fsa.go.jp/menkyo/menkyoj/kasoutuka.xlsx
 cmxz1h5y500m7erpf43d7geb1,2026-12-22,2026-12-01,AMF_FR,FR,detail,DONAUCAPITAL WERTPAPIER GMBH,https://takame.io/en/changes/cmxz1h5y500m7erpf43d7geb1,https://www.data.gouv.fr/datasets/liste-blanche-des-prestataires-de-services-sur-actifs-numeriques-psan
 cmxz1h5y400m6erpf5jptyfti,2026-12-22,2026-07-03,AMF_FR,FR,detail,BRILLIANTSCOPE TRADING LTD,https://takame.io/en/changes/cmxz1h5y400m6erpf5jptyfti,https://www.data.gouv.fr/datasets/liste-blanche-des-prestataires-de-services-sur-actifs-numeriques-psan
 cmxz1h5y300m5erpfoup3xv38,2026-12-22,2026-06-24,AMF_FR,FR,detail,BITCOIN SUISSE (EUROPE) AG,https://takame.io/en/changes/cmxz1h5y300m5erpfoup3xv38,https://www.data.gouv.fr/datasets/liste-blanche-des-prestataires-de-services-sur-actifs-numeriques-psan
